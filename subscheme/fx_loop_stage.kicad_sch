@@ -1,0 +1,62 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "265cffec-a53c-4bfc-bffc-d62853c9f8c1")
+	(paper "A4")
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 85.09 90.17) (xy 101.6 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a85e715-4974-4557-b49d-583eba63e222")
+	)
+	(global_label "A4"
+		(shape input)
+		(at 85.09 90.17 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2b81c608-cfe7-471f-9098-7f818f30ea40")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 79.8067 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "B1"
+		(shape output)
+		(at 101.6 90.17 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f495fd04-c152-490c-8736-42520fdb7b9c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 107.0647 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+)
