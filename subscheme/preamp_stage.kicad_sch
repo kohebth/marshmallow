@@ -1485,7 +1485,7 @@
 			)
 		)
 	)
-	(global_label "VB"
+	(global_label "VRB"
 		(shape input)
 		(at 160.02 48.26 0)
 		(fields_autoplaced yes)
@@ -1507,7 +1507,7 @@
 			)
 		)
 	)
-	(global_label "VB"
+	(global_label "VRB"
 		(shape input)
 		(at 142.24 48.26 0)
 		(fields_autoplaced yes)
@@ -2359,6 +2359,128 @@
 		)
 	)
 	(symbol
+		(lib_id "Amplifier_Operational:TL072")
+		(at 193.04 69.85 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "98c2bb0c-d60d-449a-9727-f15b0cc78802")
+		(property "Reference" "U3"
+			(at 193.04 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TL072"
+			(at 193.04 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 193.04 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
+			(at 193.04 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
+			(at 193.04 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" "lib/TL07x.cir"
+			(at 193.04 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" "TL072"
+			(at 193.04 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 193.04 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8"
+			(at 193.04 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "869082f5-d644-4588-84ae-fab5aab97caa")
+		)
+		(pin "5"
+			(uuid "8054c074-e28f-430d-a259-9ff156504053")
+		)
+		(pin "2"
+			(uuid "17cad005-6410-40ef-b3ee-fb3894738a6a")
+		)
+		(pin "3"
+			(uuid "7fb4d9c4-2110-4f40-858a-473a66063583")
+		)
+		(pin "7"
+			(uuid "de756e59-8fb0-4d33-9ce8-b64c4bb1a6b2")
+		)
+		(pin "4"
+			(uuid "2f8d220e-c5f0-4e0d-a323-fea914baf76d")
+		)
+		(pin "8"
+			(uuid "21f6d325-2e9c-4d6e-a08e-993192a38d9c")
+		)
+		(pin "6"
+			(uuid "48b706da-16e2-44c5-b0dc-354ff2be8501")
+		)
+		(instances
+			(project ""
+				(path "/38e3b5a3-dd3e-4f53-97c7-6c213efad414/f4efc82c-ea29-4626-b71f-5ae73f12817a"
+					(reference "U3")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Pedal:R_Pot")
 		(at 50.8 64.77 0)
 		(mirror x)
@@ -2473,127 +2595,6 @@
 				(path "/38e3b5a3-dd3e-4f53-97c7-6c213efad414/f4efc82c-ea29-4626-b71f-5ae73f12817a"
 					(reference "B_TREBLE1")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Amplifier_Operational:TL072")
-		(at 193.04 69.85 0)
-		(unit 2)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "b290a33f-ad52-48b6-a3a6-b6791daf5ced")
-		(property "Reference" "U4"
-			(at 193.04 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TL072"
-			(at 193.04 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 193.04 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
-			(at 193.04 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
-			(at 193.04 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Library" "lib/TL07x.cir"
-			(at 193.04 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Name" "TL072"
-			(at 193.04 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" "SUBCKT"
-			(at 193.04 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8"
-			(at 193.04 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "49551ea4-e84e-4898-834c-e1e98eaaac95")
-		)
-		(pin "5"
-			(uuid "b9c88e30-4127-4ba1-bc7a-ae037c3bce5d")
-		)
-		(pin "1"
-			(uuid "d02a671c-f503-4bb1-84e0-054285c0c417")
-		)
-		(pin "4"
-			(uuid "2a4f068c-6ab3-484a-9c3e-f5a6ace42416")
-		)
-		(pin "6"
-			(uuid "0555fe30-c4dd-4baf-80d6-80e217f468cf")
-		)
-		(pin "7"
-			(uuid "c41e73cd-0130-46fe-a490-7370d9982b23")
-		)
-		(pin "8"
-			(uuid "b66649d4-4ca1-46e5-a50b-2862617d6a77")
-		)
-		(pin "2"
-			(uuid "08af8e7f-b4ac-458e-90ac-07e19bc1ae7f")
-		)
-		(instances
-			(project "NotAnAmp"
-				(path "/38e3b5a3-dd3e-4f53-97c7-6c213efad414/f4efc82c-ea29-4626-b71f-5ae73f12817a"
-					(reference "U4")
-					(unit 2)
 				)
 			)
 		)
@@ -3061,127 +3062,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:TL072")
-		(at 86.36 67.31 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d34b3b1d-4e50-49dc-92c5-1b2c86ffad46")
-		(property "Reference" "U4"
-			(at 86.36 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TL072"
-			(at 86.36 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 86.36 67.31 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
-			(at 86.36 67.31 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
-			(at 86.36 67.31 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Library" "lib/TL07x.cir"
-			(at 86.36 67.31 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Name" "TL072"
-			(at 86.36 67.31 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" "SUBCKT"
-			(at 86.36 67.31 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8"
-			(at 86.36 67.31 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "fb1ea89b-2b4a-4c35-bae7-51ba01896464")
-		)
-		(pin "5"
-			(uuid "df03076a-46dc-472e-8870-e0d776b59940")
-		)
-		(pin "1"
-			(uuid "63b05901-ed14-4d6b-acbf-cfa0ef2c38b8")
-		)
-		(pin "4"
-			(uuid "2a4f068c-6ab3-484a-9c3e-f5a6ace42417")
-		)
-		(pin "6"
-			(uuid "6d42623a-14ab-4806-a7de-d3b35224f262")
-		)
-		(pin "7"
-			(uuid "d4fc9a9c-ea65-4432-9a64-615bd2fa8ff4")
-		)
-		(pin "8"
-			(uuid "b66649d4-4ca1-46e5-a50b-2862617d6a78")
-		)
-		(pin "2"
-			(uuid "a15c6173-6cf2-44d0-8bfb-c76d28ae491c")
-		)
-		(instances
-			(project "NotAnAmp"
-				(path "/38e3b5a3-dd3e-4f53-97c7-6c213efad414/f4efc82c-ea29-4626-b71f-5ae73f12817a"
-					(reference "U4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Pedal:R_Pot")
 		(at 85.09 123.19 180)
 		(unit 1)
@@ -3569,6 +3449,128 @@
 			(project "NotAnAmp"
 				(path "/38e3b5a3-dd3e-4f53-97c7-6c213efad414/f4efc82c-ea29-4626-b71f-5ae73f12817a"
 					(reference "R30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:TL072")
+		(at 86.36 67.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f32b4fb7-4241-45b7-ac10-8e0e4ddf2d96")
+		(property "Reference" "U3"
+			(at 86.36 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TL072"
+			(at 86.36 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 86.36 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
+			(at 86.36 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
+			(at 86.36 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" "lib/TL07x.cir"
+			(at 86.36 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" "TL072"
+			(at 86.36 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 86.36 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8"
+			(at 86.36 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "869082f5-d644-4588-84ae-fab5aab97caa")
+		)
+		(pin "5"
+			(uuid "8054c074-e28f-430d-a259-9ff156504053")
+		)
+		(pin "2"
+			(uuid "17cad005-6410-40ef-b3ee-fb3894738a6a")
+		)
+		(pin "3"
+			(uuid "7fb4d9c4-2110-4f40-858a-473a66063583")
+		)
+		(pin "7"
+			(uuid "de756e59-8fb0-4d33-9ce8-b64c4bb1a6b2")
+		)
+		(pin "4"
+			(uuid "2f8d220e-c5f0-4e0d-a323-fea914baf76d")
+		)
+		(pin "8"
+			(uuid "21f6d325-2e9c-4d6e-a08e-993192a38d9c")
+		)
+		(pin "6"
+			(uuid "48b706da-16e2-44c5-b0dc-354ff2be8501")
+		)
+		(instances
+			(project ""
+				(path "/38e3b5a3-dd3e-4f53-97c7-6c213efad414/f4efc82c-ea29-4626-b71f-5ae73f12817a"
+					(reference "U3")
 					(unit 1)
 				)
 			)

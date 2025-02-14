@@ -4,8 +4,9 @@
     {
       "analysis": "TRAN",
       "commands": [
-        ".tran 20u 10 0",
-        ".kicad adjustpaths"
+        ".tran 1u 100m",
+        ".kicad adjustpaths",
+        ".save all"
       ],
       "dottedSecondary": true,
       "margins": {
@@ -16,12 +17,28 @@
       },
       "measurements": [],
       "showGrid": true,
-      "traces": []
+      "traces": [
+        {
+          "color": "rgb(152, 78, 163)",
+          "signal": "V(A2)",
+          "trace_type": 257
+        },
+        {
+          "color": "rgb(77, 175, 74)",
+          "signal": "V(A3)",
+          "trace_type": 257
+        },
+        {
+          "color": "rgb(55, 126, 184)",
+          "signal": "V(B2)",
+          "trace_type": 257
+        }
+      ]
     },
     {
       "analysis": "AC",
       "commands": [
-        ".ac dec 200 10 20k",
+        ".ac dec 200 20 20k",
         ".kicad adjustpaths",
         ".save all",
         ".probe alli",
@@ -43,7 +60,7 @@
           "trace_type": 521
         },
         {
-          "color": "rgb(255, 127, 0)",
+          "color": "rgb(152, 78, 163)",
           "signal": "V(A2) (gain)",
           "trace_type": 521
         },
@@ -53,7 +70,7 @@
           "trace_type": 521
         },
         {
-          "color": "rgb(152, 78, 163)",
+          "color": "rgb(77, 175, 74)",
           "signal": "V(B2) (gain)",
           "trace_type": 521
         }

@@ -1,11 +1,3 @@
-* TL074 QUAD OPERATIONAL AMPLIFIER
-*.SUBCKT TL074    1 2 3 4 5 6 7 8 9 10 11 12 13 14
-*XUA 3 2 4 11 1 TL071
-*XUB 5 6 4 11 7 TL071
-*XUC 10 9 4 11 8 TL071
-*XUD 12 13 4 11 14 TL071
-*.ENDS
-
 * TL071 OPERATIONAL AMPLIFIER "MACROMODEL" SUBCIRCUIT
 * CREATED USING PARTS RELEASE 4.01 ON 06/16/89 AT 13:08
 * (REV N/A)      SUPPLY VOLTAGE: +/-15V
@@ -64,5 +56,30 @@
 *
 XUA 3 2 8 4 1 TL071
 XUB 5 6 8 4 7 TL071
+.ENDS
+
+* TL074 QUAD OPERATIONAL AMPLIFIER
+* (REV N/A)      SUPPLY VOLTAGE: +/-15V
+* CONNECTIONS:   OUTPUT 1
+*                | INPUT 1-
+*                | | INPUT 1+
+*                | | | POSITIVE POWER SUPPLY
+*                | | | | INPUT 2+
+*                | | | | | INPUT 2-
+*                | | | | | | OUTPUT 2
+*                | | | | | | | OUTPUT 3
+*                | | | | | | | | INPUT 3-
+*                | | | | | | | | | INPUT 3+
+*                | | | | | | | | | |  NEGATIVE POWER SUPPLY
+*                | | | | | | | | | |  |  INPUT 4+
+*                | | | | | | | | | |  |  |  INPUT 4-
+*                | | | | | | | | | |  |  |  |  OUTPUT 4
+*                | | | | | | | | | |  |  |  |  |
+.SUBCKT TL074    1 2 3 4 5 6 7 8 9 10 11 12 13 14
+*
+XUA  3  2  4 11  1 TL071
+XUB  5  6  4 11  7 TL071
+XUC 10  9  4 11  8 TL071
+XUD 12 13  4 11 14 TL071
 .ENDS
 

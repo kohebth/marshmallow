@@ -8,7 +8,6 @@
 
         R12 1 2 {r1}
         R23 2 3 {r2}
-
 .ENDS
 
 .SUBCKT POT_B 1 2 3 PARAMS: r=10k pos=0.5

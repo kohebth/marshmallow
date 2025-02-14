@@ -1,0 +1,9 @@
+.SUBCKT TS S SN T TN PARAMS: ssn=0.0 ttn=0.0
+
+	.PARAM r1 = {ssn * 10000000}
+	.PARAM r2 = {ttn * 10000000}
+	
+	R1 S SN {r1}
+	R2 T TN {r2}
+.ENDS
+
