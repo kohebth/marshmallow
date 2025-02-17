@@ -1265,6 +1265,12 @@
 		(uuid "7103577a-5ba7-4a3b-8b2f-74cce0e20a5f")
 	)
 	(junction
+		(at 41.91 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "723997d4-df1b-44ad-b583-eabe861e7a9f")
+	)
+	(junction
 		(at 200.66 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1760,6 +1766,16 @@
 	)
 	(wire
 		(pts
+			(xy 217.17 115.57) (xy 217.17 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c6b8768-a12e-4fe1-9661-157efbf6fd17")
+	)
+	(wire
+		(pts
 			(xy 175.26 153.67) (xy 176.53 153.67)
 		)
 		(stroke
@@ -1947,6 +1963,16 @@
 			(type default)
 		)
 		(uuid "8f47e4a2-49b5-427f-999c-d0c378f5ce58")
+	)
+	(wire
+		(pts
+			(xy 41.91 40.64) (xy 45.72 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90d39239-daed-4901-a8c9-a3e3673b96e5")
 	)
 	(wire
 		(pts
@@ -2180,6 +2206,16 @@
 	)
 	(wire
 		(pts
+			(xy 25.4 40.64) (xy 41.91 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5de12f4-009f-42ed-ac95-211a79733b12")
+	)
+	(wire
+		(pts
 			(xy 154.94 137.16) (xy 161.29 137.16)
 		)
 		(stroke
@@ -2320,6 +2356,16 @@
 	)
 	(wire
 		(pts
+			(xy 219.71 115.57) (xy 217.17 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2a3b69b-76ff-4c5f-81e9-2fc8a6345cdc")
+	)
+	(wire
+		(pts
 			(xy 252.73 138.43) (xy 252.73 142.24)
 		)
 		(stroke
@@ -2427,16 +2473,6 @@
 			(type default)
 		)
 		(uuid "e279bd91-090d-4f3e-96d9-36802b5be960")
-	)
-	(wire
-		(pts
-			(xy 41.91 40.64) (xy 45.72 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2cd4c71-ce5d-4405-940d-044d4515bba3")
 	)
 	(wire
 		(pts
@@ -2566,6 +2602,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "BXLR"
+		(shape input)
+		(at 219.71 115.57 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6b51ace9-64f4-4e0d-ae3f-76c42a0a6332")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 227.4728 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)

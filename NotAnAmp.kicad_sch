@@ -2126,7 +2126,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 67.31) (xy 228.6 67.31)
+			(xy 215.9 67.31) (xy 218.44 67.31)
 		)
 		(stroke
 			(width 0)
@@ -2156,7 +2156,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 43.18) (xy 228.6 43.18)
+			(xy 215.9 43.18) (xy 218.44 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2516,6 +2516,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 43.18) (xy 228.6 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae8a06fc-a87e-4c04-86a9-ce40cdbd7cc1")
+	)
+	(wire
+		(pts
 			(xy 171.45 120.65) (xy 175.26 120.65)
 		)
 		(stroke
@@ -2523,6 +2533,16 @@
 			(type default)
 		)
 		(uuid "b27268f9-da1d-445d-abc5-3c2b15e0185a")
+	)
+	(wire
+		(pts
+			(xy 226.06 67.31) (xy 228.6 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b62af831-908b-482e-9ce6-287738d69dc0")
 	)
 	(wire
 		(pts
@@ -2928,7 +2948,7 @@
 			)
 		)
 	)
-	(global_label "VRD"
+	(global_label "VRA"
 		(shape input)
 		(at 195.58 74.93 180)
 		(fields_autoplaced yes)
@@ -2940,7 +2960,7 @@
 		)
 		(uuid "8b06b890-7866-4328-8ef3-3739707d6ff3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 188.9662 74.93 0)
+			(at 189.1476 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3057,6 +3077,74 @@
 				)
 				(justify right)
 				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 222.25 67.31 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "00684615-bae3-4a19-883d-dd1de6f8bb39")
+		(property "Reference" "C10"
+			(at 222.25 59.69 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "680n"
+			(at 222.25 62.23 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 66.3448 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 222.25 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 222.25 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "41725797-4fd8-42a1-8f6c-515b19fbae14")
+		)
+		(pin "1"
+			(uuid "41e9ab98-4404-435a-ae8a-7e99398d6c1a")
+		)
+		(instances
+			(project "NotAnAmp"
+				(path "/38e3b5a3-dd3e-4f53-97c7-6c213efad414"
+					(reference "C10")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -4401,6 +4489,74 @@
 			(project "NotAnAmp"
 				(path "/38e3b5a3-dd3e-4f53-97c7-6c213efad414"
 					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 222.25 43.18 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a1c66b84-76d0-475e-a0d0-98f8c61e2ac3")
+		(property "Reference" "C27"
+			(at 222.25 35.56 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "680n"
+			(at 222.25 38.1 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 42.2148 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 222.25 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 222.25 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7e87b876-6010-4ca7-8ce9-3a30cb6e268b")
+		)
+		(pin "1"
+			(uuid "15b6001a-0a10-45d4-80cd-146208f26fdb")
+		)
+		(instances
+			(project "NotAnAmp"
+				(path "/38e3b5a3-dd3e-4f53-97c7-6c213efad414"
+					(reference "C27")
 					(unit 1)
 				)
 			)

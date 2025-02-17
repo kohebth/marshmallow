@@ -1563,7 +1563,7 @@
 		(uuid "2dd2e102-5173-470e-90c3-1c1f6b9da785")
 	)
 	(junction
-		(at 114.3 80.01)
+		(at 114.3 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3847666f-30ce-4833-93be-08f8457e8f30")
@@ -1695,7 +1695,7 @@
 		(uuid "9d77854b-3d5a-4709-961b-6de0d763c398")
 	)
 	(junction
-		(at 114.3 33.02)
+		(at 114.3 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c1ad53c6-44d9-42cc-b3a8-5e4d2aa3a130")
@@ -1742,16 +1742,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 87.63) (xy 88.9 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "080d1cca-f4a4-4429-af7c-a4bf018b3dc2")
-	)
-	(wire
-		(pts
 			(xy 50.8 95.25) (xy 50.8 92.71)
 		)
 		(stroke
@@ -1782,7 +1772,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 87.63) (xy 88.9 80.01)
+			(xy 88.9 97.79) (xy 88.9 105.41)
 		)
 		(stroke
 			(width 0)
@@ -1792,7 +1782,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 80.01) (xy 114.3 80.01)
+			(xy 88.9 105.41) (xy 114.3 105.41)
 		)
 		(stroke
 			(width 0)
@@ -1819,6 +1809,16 @@
 			(type default)
 		)
 		(uuid "162f2414-6cac-43d8-a2a6-138e9870346c")
+	)
+	(wire
+		(pts
+			(xy 114.3 107.95) (xy 114.3 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17a10ecd-f184-4465-88ba-48b2ead0796d")
 	)
 	(wire
 		(pts
@@ -1862,7 +1862,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 33.02) (xy 88.9 33.02)
+			(xy 114.3 58.42) (xy 88.9 58.42)
 		)
 		(stroke
 			(width 0)
@@ -1922,7 +1922,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 90.17) (xy 114.3 90.17)
+			(xy 109.22 95.25) (xy 114.3 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1962,7 +1962,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 40.64) (xy 93.98 40.64)
+			(xy 88.9 50.8) (xy 93.98 50.8)
 		)
 		(stroke
 			(width 0)
@@ -1992,6 +1992,16 @@
 	)
 	(wire
 		(pts
+			(xy 88.9 97.79) (xy 93.98 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "322d01d4-2b70-4eed-ae5d-a7103092a73f")
+	)
+	(wire
+		(pts
 			(xy 153.67 167.64) (xy 153.67 172.72)
 		)
 		(stroke
@@ -2012,7 +2022,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 80.01) (xy 114.3 90.17)
+			(xy 114.3 105.41) (xy 114.3 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2082,7 +2092,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 43.18) (xy 114.3 43.18)
+			(xy 109.22 48.26) (xy 114.3 48.26)
 		)
 		(stroke
 			(width 0)
@@ -2269,16 +2279,6 @@
 			(type default)
 		)
 		(uuid "7aab38d7-a483-45dc-b8ef-df753de7322d")
-	)
-	(wire
-		(pts
-			(xy 114.3 73.66) (xy 114.3 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ac0d2d8-6f03-46a1-8ada-8a76a1adf696")
 	)
 	(wire
 		(pts
@@ -2502,7 +2502,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 26.67) (xy 114.3 33.02)
+			(xy 114.3 60.96) (xy 114.3 58.42)
 		)
 		(stroke
 			(width 0)
@@ -2582,7 +2582,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 40.64) (xy 88.9 33.02)
+			(xy 88.9 50.8) (xy 88.9 58.42)
 		)
 		(stroke
 			(width 0)
@@ -2592,7 +2592,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 33.02) (xy 114.3 43.18)
+			(xy 114.3 58.42) (xy 114.3 48.26)
 		)
 		(stroke
 			(width 0)
@@ -2621,23 +2621,23 @@
 		(uuid "faa2009a-7221-4dc2-8eba-ef241909cd05")
 	)
 	(global_label "VRB"
-		(shape input)
-		(at 114.3 73.66 0)
+		(shape output)
+		(at 114.3 107.95 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "15a8dfe8-bba8-4862-9f0e-81d5ce707186")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 119.6438 73.66 0)
+			(at 114.3 114.5638 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -2665,23 +2665,23 @@
 		)
 	)
 	(global_label "VRA"
-		(shape input)
-		(at 114.3 26.67 0)
+		(shape output)
+		(at 114.3 60.96 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "8217b6df-674b-4009-9b34-b692ccf99660")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 119.4624 26.67 0)
+			(at 114.3 67.3924 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -3336,16 +3336,15 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL074")
-		(at 101.6 90.17 0)
+		(at 101.6 95.25 0)
 		(unit 4)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "512757f0-c16e-4f71-a509-a7f7c9ea75e7")
 		(property "Reference" "U2"
-			(at 101.6 80.01 0)
+			(at 101.6 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3353,7 +3352,7 @@
 			)
 		)
 		(property "Value" "TL074"
-			(at 101.6 82.55 0)
+			(at 101.6 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3361,7 +3360,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.33 87.63 0)
+			(at 100.33 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3370,7 +3369,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
-			(at 102.87 85.09 0)
+			(at 102.87 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3379,7 +3378,7 @@
 			)
 		)
 		(property "Description" "Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14"
-			(at 101.6 90.17 0)
+			(at 101.6 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3388,7 +3387,7 @@
 			)
 		)
 		(property "Sim.Library" "lib/TL07x.cir"
-			(at 101.6 90.17 0)
+			(at 101.6 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3397,7 +3396,7 @@
 			)
 		)
 		(property "Sim.Name" "TL074"
-			(at 101.6 90.17 0)
+			(at 101.6 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3406,7 +3405,7 @@
 			)
 		)
 		(property "Sim.Device" "SUBCKT"
-			(at 101.6 90.17 0)
+			(at 101.6 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3415,7 +3414,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8 9=9 10=10 11=11 12=12 13=13 14=14"
-			(at 101.6 90.17 0)
+			(at 101.6 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4099,7 +4098,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL072")
-		(at 101.6 43.18 0)
+		(at 101.6 48.26 0)
 		(unit 2)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4107,7 +4106,7 @@
 		(dnp no)
 		(uuid "8bf45a64-7c63-4d90-85d3-6fa12b335e4f")
 		(property "Reference" "U1"
-			(at 101.6 33.02 0)
+			(at 101.6 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4115,7 +4114,7 @@
 			)
 		)
 		(property "Value" "TL072"
-			(at 101.6 35.56 0)
+			(at 101.6 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4123,7 +4122,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 43.18 0)
+			(at 101.6 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4132,7 +4131,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
-			(at 101.6 43.18 0)
+			(at 101.6 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4141,7 +4140,7 @@
 			)
 		)
 		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
-			(at 101.6 43.18 0)
+			(at 101.6 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4150,7 +4149,7 @@
 			)
 		)
 		(property "Sim.Library" "lib/TL07x.cir"
-			(at 101.6 43.18 0)
+			(at 101.6 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4159,7 +4158,7 @@
 			)
 		)
 		(property "Sim.Name" "TL072"
-			(at 101.6 43.18 0)
+			(at 101.6 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4168,7 +4167,7 @@
 			)
 		)
 		(property "Sim.Device" "SUBCKT"
-			(at 101.6 43.18 0)
+			(at 101.6 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4177,7 +4176,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8"
-			(at 101.6 43.18 0)
+			(at 101.6 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4903,6 +4902,7 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""

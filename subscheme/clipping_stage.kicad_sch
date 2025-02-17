@@ -1675,6 +1675,16 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 83.82) (xy 35.56 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68d1ad8d-8411-4f37-8f14-6b29a05d10a4")
+	)
+	(wire
+		(pts
 			(xy 143.51 110.49) (xy 129.54 110.49)
 		)
 		(stroke
@@ -1832,16 +1842,6 @@
 			(type default)
 		)
 		(uuid "8f81e65e-5cfd-47d3-809b-94bf6c2788c0")
-	)
-	(wire
-		(pts
-			(xy 30.48 83.82) (xy 35.56 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8fde4f34-6d11-48eb-98ec-c3f388f11e9b")
 	)
 	(wire
 		(pts
@@ -3794,7 +3794,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "27k"
+		(property "Value" "10k"
 			(at 186.055 107.315 90)
 			(effects
 				(font
