@@ -1,0 +1,151 @@
+.title KiCad schematic
+.include "/home/duync/personal/NotAnAmp/lib/Diode.lib"
+.include "/home/duync/personal/NotAnAmp/lib/Pot.lib"
+.include "/home/duync/personal/NotAnAmp/lib/TL07x.cir"
+.model __LED1 D
+.model __D7 D
++           bv_max=20
+.save all
+.param CABHIGHRES = 0.4
+.param CABMIDRES = 0
+.param CABRESONATE = 0.5
+.param CABSIZE = 0.7
+.param CABPUNCH = 0
+.param CABVOL = 0.5
+.param AMPTIGHT = 0.5
+.param AMPGAIN = 0.5
+.param AMPPRES = 0
+.param AMPBASS = 0.5
+.param AMPTREB = 0.5
+.param AMPMID = 0.5
+.param AMPVOL = 0.5
+
+V2 A1 GND DC 0 SIN( 0 100m 500 0 0 0 ) AC 1  
+V1 +9V GND DC 9 
+C1 Net-_C1-Pad1_ A1 22n
+R3 Net-_U1A-+_ Net-_C1-Pad1_ 10k
+XU1 A2 Net-_U1A--_ Net-_U1A-+_ GND Net-_U1B-+_ Net-_U1B--_ Net-_D1-K_ VCC TL072
+R5 A2 Net-_U1A--_ 39k
+R2 VA Net-_C1-Pad1_ 330k
+R1 A1 GND 1Meg
+R4 VA Net-_U1A--_ 22k
+C2 Net-_U1A-+_ GND 47p
+D1 Net-_D1-K_ Net-_D1-A_ 1N4148W
+D2 Net-_D1-A_ Net-_D1-K_ 1N4148W
+C6 Net-_D1-K_ Net-_U1B--_ 47p
+C4 Net-_C4-Pad1_ GND 100n
+R9 Net-_D1-A_ Net-_U1B--_ 22k
+R7 Net-_C4-Pad1_ Net-_U1B--_ 22k
+R24 A3 Net-_C_PRES1-Pad1_ 2.2k
+D9 VB A3 1N4148W
+D8 A3 VB 1N4148W
+C18 A3 GND 10n
+D3 Net-_D3-K_ Net-_D3-A_ 1N4148W
+R12 Net-_D3-A_ Net-_U2A--_ 22k
+XA_GAIN1 Net-_D1-A_ Net-_D1-K_ Net-_D1-K_ POT_A r=1Meg pos={AMPGAIN}
+R10 Net-_D1-K_ unconnected-_R10-Pad2_ 470k
+C7 Net-_C7-Pad1_ Net-_D1-K_ 47n
+R11 Net-_U2A--_ Net-_C7-Pad1_ 22k
+C9 Net-_C9-Pad1_ Net-_C9-Pad2_ 100p
+XC_PRES1 Net-_C_PRES1-Pad1_ Net-_C_PRES1-Pad1_ Net-_C9-Pad1_ POT_C r=10k pos={AMPPRES}
+XU2 Net-_D5-K_ Net-_U2A--_ VB GND VB Net-_U2B--_ Net-_C9-Pad1_ VCC TL072
+R16 Net-_C9-Pad1_ Net-_C9-Pad2_ 27k
+R15 Net-_C9-Pad2_ Net-_U2B--_ 10k
+R14 Net-_U2B--_ Net-_D5-K_ 10k
+C8 Net-_D5-K_ Net-_D3-A_ 120p
+R13 Net-_D5-K_ Net-_U2A--_ 220k
+D6 Net-_D4-A_ Net-_D5-K_ 1N4148W
+D5 Net-_D5-K_ Net-_D3-K_ 1N4148W
+D4 Net-_D3-A_ Net-_D4-A_ 1N4148W
+R6 VA Net-_C_TIGHT1-Pad1_ 4.7k
+C5 Net-_U1B-+_ GND 1n
+R8 Net-_C3-Pad1_ Net-_U1B-+_ 10k
+C3 Net-_C3-Pad1_ A2 10n
+XC_TIGHT1 Net-_C_TIGHT1-Pad1_ Net-_C_TIGHT1-Pad1_ Net-_C3-Pad1_ POT_C r=100k pos={AMPTIGHT}
+C24 Net-_C24-Pad1_ Net-_A_MIDS1-Pad1_ 220n
+XA_MIDS1 Net-_A_MIDS1-Pad1_ Net-_A_MIDS1-Pad2_ Net-_A_MIDS1-Pad3_ POT_A r=100k pos={AMPMID}
+R32 Net-_A_MIDS1-Pad3_ Net-_C25-Pad1_ 22k
+R28 VB Net-_A_LEVEL1-Pad2_ 470k
+R31 Net-_C24-Pad1_ GND 100k
+R33 A4 Net-_C24-Pad1_ 3.3k
+R29 Net-_U4B--_ Net-_A_MIDS1-Pad2_ 2.2k
+R30 Net-_U4B-+_ Net-_A_LEVEL1-Pad2_ 2.2k
+XU4 Net-_C20-Pad1_ Net-_U4A--_ Net-_U4A-+_ GND Net-_U4B-+_ Net-_U4B--_ Net-_A_MIDS1-Pad1_ VCC TL072
+C23 Net-_A_MIDS1-Pad1_ Net-_U4B--_ 2.2n
+C25 Net-_C25-Pad1_ GND 10n
+R26 Net-_C20-Pad1_ Net-_C21-Pad2_ 33k
+XA_LEVEL1 VB Net-_A_LEVEL1-Pad2_ Net-_A_LEVEL1-Pad3_ POT_A r=50k pos={AMPVOL}
+C22 Net-_A_LEVEL1-Pad3_ Net-_C20-Pad1_ 470p
+R27 Net-_A_LEVEL1-Pad3_ Net-_C20-Pad1_ 47k
+C21 Net-_C21-Pad1_ Net-_C21-Pad2_ 220n
+XC_BASS1 GND GND Net-_C21-Pad1_ POT_C r=100k pos={AMPBASS}
+R25 Net-_C21-Pad2_ Net-_U4A--_ 33k
+C19 Net-_B_TREBLE1-Pad1_ GND 4.7n
+C20 Net-_C20-Pad1_ Net-_U4A--_ 22n
+XB_TREBLE1 Net-_B_TREBLE1-Pad1_ Net-_U4A-+_ A3 POT_B r=100k pos={AMPTREB}
+XU8 Net-_U8A--_ Net-_U8A--_ Net-_U8A-+_ GND unconnected-_U8B-+-Pad5_ unconnected-_U8B---Pad6_ unconnected-_U8-Pad7_ VCC TL072
+C31 GND Net-_U8A-+_ 470p
+R42 Net-_U8A-+_ Net-_C42-Pad2_ 10k
+C29 Net-_U5A--_ Net-_C29-Pad2_ 100n
+R40 GND Net-_C29-Pad2_ 1k
+XA_MIDRES1 Net-_A_MIDRES1-Pad1_ Net-_A_MIDRES1-Pad2_ Net-_U5A--_ POT_A r=10k pos={CABMIDRES}
+R41 Net-_C42-Pad2_ Net-_A_MIDRES1-Pad2_ 22k
+C42 Net-_U8A--_ Net-_C42-Pad2_ 4.7n
+C30 Net-_C29-Pad2_ Net-_A_MIDRES1-Pad1_ 100n
+C33 Net-_U7B--_ Net-_C33-Pad2_ 8.2n
+R44 Net-_U7B-+_ Net-_C33-Pad2_ 10k
+XHIGHRES1 Net-_HIGHRES1-Pad1_ Net-_HIGHRES1-Pad1_ Net-_U8A--_ POT_B r=100k pos={CABHIGHRES}
+XU7 Net-_U6B-+_ Net-_U6B-+_ Net-_U7A-+_ GND Net-_U7B-+_ Net-_U7B--_ Net-_U7B--_ VCC TL072
+XU5 Net-_U5A--_ Net-_U5A--_ Net-_U5A-+_ GND Net-_U5B-+_ Net-_U5B--_ Net-_U5B--_ VCC TL072
+C32 GND Net-_U7B-+_ 1n
+R50 B2 Net-_C41-Pad2_ 10k
+C41 Net-_U5B--_ Net-_C41-Pad2_ 470n
+R43 Net-_C33-Pad2_ Net-_HIGHRES1-Pad1_ 4.7k
+R46 Net-_U6B-+_ Net-_C35-Pad2_ 4.7k
+C36 Net-_C35-Pad2_ Net-_U7A-+_ 47n
+R47 Net-_U7A-+_ Net-_A_SIZE1-Pad2_ 100k
+R51 B2 GND 10k
+XU6 VC Net-_U6A--_ VC GND Net-_U6B-+_ Net-_U6B--_ Net-_U5B-+_ VCC TL072
+XB_RESONANCE1 unconnected-_B_RESONANCE1-Pad1_ Net-_B_RESONANCE1-Pad2_ Net-_U7B--_ POT_B r=100k pos={CABRESONATE}
+C34 Net-_U7B--_ Net-_B_RESONANCE1-Pad2_ 10n
+C35 Net-_C35-Pad1_ Net-_C35-Pad2_ 47n
+R45 Net-_C35-Pad1_ Net-_B_RESONANCE1-Pad2_ 1k
+XB_PUNCH1 Net-_A_CABVOL1-Pad2_ Net-_U6B--_ Net-_B_PUNCH1-Pad3_ POT_B r=100k pos={CABPUNCH}
+C38 Net-_B_PUNCH1-Pad3_ Net-_C38-Pad2_ 5.6n
+XA_CABVOL1 Net-_U5B-+_ Net-_A_CABVOL1-Pad2_ Net-_A_CABVOL1-Pad2_ POT_A r=100k pos={CABVOL}
+C37 Net-_A_CABVOL1-Pad2_ Net-_U5B-+_ 3.3n
+R48 Net-_C40-Pad2_ Net-_A_CABVOL1-Pad2_ 10k
+C40 GND Net-_C40-Pad2_ 470n
+R49 GND Net-_C38-Pad2_ 15k
+C39 Net-_C38-Pad2_ Net-_A_CABVOL1-Pad2_ 18n
+R37 A4 GND 1Meg
+R39 Net-_C26-Pad2_ Net-_U5A-+_ 10k
+C26 A4 Net-_C26-Pad2_ 470n
+R38 VC Net-_C26-Pad2_ 1Meg
+XA_SIZE1 VC Net-_A_SIZE1-Pad2_ Net-_A_SIZE1-Pad2_ POT_A r=500k pos={CABSIZE}
+C14 Net-_C14-Pad1_ GND 22u
+R18 Net-_C14-Pad1_ VCC 20k
+C12 VCC GND 47u
+XU3 VA VA Net-_U3A-+_ GND Net-_U3B-+_ VB VB VCC TL072
+R35 Net-_C27-Pad1_ GND 33k
+R36 Net-_U6A--_ Net-_C27-Pad1_ 2.2k
+R21 Net-_C15-Pad1_ GND 22k
+C10 VCC GND 100n
+C11 VCC GND 100n
+DLED1 GND Net-_LED1-A_ __LED1
+R17 VCC +9V 10
+RLED1 +9V Net-_LED1-A_ 4.7k
+D7 +9V +9V __D7
+R23 Net-_U3B-+_ Net-_C15-Pad1_ 2.2k
+C16 Net-_C14-Pad1_ GND 100n
+R20 Net-_C14-Pad1_ GND 22k
+R22 Net-_U3A-+_ Net-_C14-Pad1_ 2.2k
+C27 Net-_C27-Pad1_ GND 22u
+R34 Net-_C27-Pad1_ VCC 30k
+C126 VCC GND 100u
+R19 Net-_C15-Pad1_ VCC 20k
+C17 Net-_C15-Pad1_ GND 100n
+C15 Net-_C15-Pad1_ GND 22u
+C13 VCC GND 22u
+C28 Net-_C27-Pad1_ GND 100n
+.end

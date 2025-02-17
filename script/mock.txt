@@ -1,0 +1,6 @@
+.option method=ps
+V1 1 0 DC 10
+R1 1 0 1k
+.tran 1m 10m
+.end
+run

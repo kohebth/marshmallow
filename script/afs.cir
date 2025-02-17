@@ -1,0 +1,120 @@
+.subckt FSIG vout vref infile="no-file"
+
+AFS %vd([vout vref]) filesrc
+
+.model filesrc filesource (
+    + file=infile
+    + amploffset=[0]
+    + amplscale=[1]
+    + timeoffset=0
+    + timescale=1
+    + timerelative=false
+    + amplstep=false)
+
+.ends
+
+
+X1 A1 0 FSIG infile="signal.txt"
+
+ac [.ac line args] : Do an ac analysis.
+alias [[word] alias] : Define an alias.
+alter devspecs : parmname value : Alter device parameters.
+altermod devspecs : parmname value : Alter model parameters.
+alterparam devspecs : parmname value : Alter .param parameters.
+asciiplot plotargs : Produce ascii plots.
+aspice file [outfile] : Run a spice job asynchronously.
+bug : Report a ngspice bug.
+cd [directory] : Change working directory.
+circbyline line : Enter a circuit line.
+codemodel library library ... : Loads the code model libraries.
+compose var parm=val ... : Compose a vector.
+cross vecname number [ vector ... ] : Make a vector in a strange way.
+dc [.dc line args] : Do a dc analysis.
+define [[func (args)] stuff] : Define a user-definable function.
+deftype spec name pat ... : Redefine vector and plot types.
+
+delete [all] [break number ...] : Delete breakpoints and traces.
+destroy [plotname] ... : Throw away all the data in the plot.
+diff plotname plotname [vec ...] : 'diff' two plots.
+display : Display vector status.
+disto [.disto line args] : Do an distortion analysis.
+dump : Print a dump of the current circuit.
+echo [stuff ...] : Print stuff.
+edisplay node node ... : Print all event nodes.
+edit [filename] : Edit a spice deck and then load it in.
+eprint node node ... : Print event values.
+eprvcd [-a] [-t timescale] node node ... : Print event values into VCD file.
+esave all | none | node node ... : Save event values.
+fft vector ... : Create a frequency domain plot with FFT.
+fourier fund_freq vector ... : Do a fourier analysis of some data.
+getcwd [directory] : Print current working directory.
+gnuplot file plotargs : Send plot to gnuplot.
+hardcopy file plotargs : Produce hardcopy plots.
+help [subject] ... : Hierarchical documentation browser.
+history [-r] [number] : Print command history.
+iplot [-w width] [-s initial_steps] [all] [node ...] : Incrementally plot nodes.
+jobs : Report on asynchronous spice jobs.
+let varname = expr : Assign vector variables.
+listing [logical] [physical] [deck] : Print the current circuit.
+load file ... : Load in data.
+mc_source : Re-source the actual circuit deck for MC simulation.
+meas various ... : User defined signal evaluation.
+newhelp [command name] ... : help.
+noise [.noise line args] : Do a noise analysis.
+oldhelp [command name] ... : Print help.
+op [.op line args] : Determine the operating point of the circuit.
+option [option] [option = value] ... : Set a simulator option.
+options [option] [option = value] ... : Set a simulator option.
+osdi library library ... : Loads a osdi library.
+plot expr ... [vs expr] [xl xlo xhi] [yl ylo yhi] : Plot things.
+print [col] expr ... : Print vector values.
+psd vector ... : Create a power spetral density plot with FFT.
+pz [.pz line args] : Do a pole / zero analysis.
+quit : Quit ngspice.
+rehash : Rebuild the unix command database.
+remcirc : Remove current citcuit.
+removecirc [circuit name] : Remove the current circuit from memory.
+remzerovec remove zero length vectors.
+reset : Terminate a simulation after a breakpoint (formerly 'end').
+reshape vector ... [ shape ] : change the dimensions of a vector.
+resume : Continue after a stop.
+rspice [input file] : Run a spice job remotely.
+run [rawfile] : Run the simulation as specified in the input file.
+rusage [resource ...] : Print current resource usage.
+save [all] [node ...] : Save a spice output.
+sens [.sens line args] : Do a sensitivity analysis.
+set [option] [option = value] ... : Set a variable.
+setcirc [circuit name] : Change the current circuit.
+setcs [option] [option = value] ... : Set a variable, case remains as given.
+setplot [plotname] : Change the current working plot.
+setscale [vecname [vecname]] : Change default scale of current working plot
+  or set/clear the scale for a single vector.
+setseed [seed value] : Reset the random number generator with new seed value.
+shell [args] : Fork a shell, or execute the command.
+shift [var] [number] : Shift argv or the named list var to the left.
+show devices ... : parameters ... : Print out device summary.
+showmod models ... : parameters ... : Print out model summary.
+snload file : Load a snapshot.
+snsave file : Save a snapshot.
+source file : Source a ngspice file.
+sp [.sp line args] : Do an S-parameter analysis.
+spec start_freq stop_freq step_freq vector ... : Create a frequency domain plot.
+state (unimplemented) : Print the state of the circuit.
+status : Print the current breakpoints and traces.
+step [number] : Iterate number times, or one.
+stop [stop args] : Set a breakpoint.
+sysinfo Print out system info summary.
+tf [.tran line args] : Do a transient analysis.
+trace [all] [node ...] : Trace a node.
+tran [.tran line args] : Do a transient analysis.
+transpose varname ... : Perform matrix transposition on multi-D vectors.
+tutorial [subject] ... : Hierarchical documentation browser.
+unalias word ... : Undefine an alias.
+undefine [func ...] : Undefine a user-definable function.
+unlet varname ... : Undefine vectors.
+unset varname ... : Unset a variable.
+version [number] : Print the version number.
+where : Print last non-converging node or device
+wrdata file plotargs : Send plot data to file.
+write file expr ... : Write data to a file.
+wrs2p file : Send s-param data to file.
