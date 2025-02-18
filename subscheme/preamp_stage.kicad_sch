@@ -1463,7 +1463,7 @@
 		)
 		(uuid "f87ff560-8432-486f-a285-a1d8982125ff")
 	)
-	(global_label "A3"
+	(global_label "A_Preamp_IN"
 		(shape input)
 		(at 43.18 52.07 180)
 		(fields_autoplaced yes)
@@ -1475,7 +1475,7 @@
 		)
 		(uuid "0bd97206-0bdb-4a55-af11-560ff2415fae")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 37.8967 52.07 0)
+			(at 28.0996 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1529,7 +1529,7 @@
 			)
 		)
 	)
-	(global_label "A4"
+	(global_label "A_Send"
 		(shape output)
 		(at 247.65 69.85 0)
 		(fields_autoplaced yes)
@@ -1541,7 +1541,7 @@
 		)
 		(uuid "cc39bb07-630d-4053-b232-76671be164cb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 252.9333 69.85 0)
+			(at 257.2875 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)

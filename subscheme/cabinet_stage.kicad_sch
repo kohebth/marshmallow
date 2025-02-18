@@ -2206,7 +2206,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 40.64) (xy 41.91 40.64)
+			(xy 38.1 40.64) (xy 41.91 40.64)
 		)
 		(stroke
 			(width 0)
@@ -2584,9 +2584,9 @@
 		)
 		(uuid "fc3f8603-b0c8-4eed-b392-3daeffe432f7")
 	)
-	(global_label "B1"
+	(global_label "C_Cab_IN"
 		(shape input)
-		(at 25.4 40.64 180)
+		(at 38.1 40.64 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2596,7 +2596,7 @@
 		)
 		(uuid "03211d12-6197-46e1-8e07-049828d7736b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 19.9353 40.64 0)
+			(at 26.4063 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2606,7 +2606,7 @@
 			)
 		)
 	)
-	(global_label "BXLR"
+	(global_label "C_Cab_XLR"
 		(shape input)
 		(at 219.71 115.57 0)
 		(fields_autoplaced yes)
@@ -2618,7 +2618,7 @@
 		)
 		(uuid "6b51ace9-64f4-4e0d-ae3f-76c42a0a6332")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 227.4728 115.57 0)
+			(at 232.976 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2650,7 +2650,7 @@
 			)
 		)
 	)
-	(global_label "B2"
+	(global_label "C_Cab_OUT"
 		(shape input)
 		(at 266.7 128.27 0)
 		(fields_autoplaced yes)
@@ -2662,7 +2662,7 @@
 		)
 		(uuid "f4da951c-1e97-47db-abc6-66d463cdcab0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 272.1647 128.27 0)
+			(at 280.087 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5468,7 +5468,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "100k"
 			(at 255.27 135.8899 0)
 			(effects
 				(font
