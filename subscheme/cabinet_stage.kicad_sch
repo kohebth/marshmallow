@@ -2628,7 +2628,7 @@
 			)
 		)
 	)
-	(global_label "VRA"
+	(global_label "VRC"
 		(shape input)
 		(at 82.55 96.52 0)
 		(fields_autoplaced yes)
@@ -2640,7 +2640,7 @@
 		)
 		(uuid "71743c4b-ad8e-4a3e-a253-7637c0b7901a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 88.9824 96.52 0)
+			(at 89.1638 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2672,7 +2672,7 @@
 			)
 		)
 	)
-	(global_label "VRA"
+	(global_label "VRC"
 		(shape input)
 		(at 57.15 20.32 0)
 		(fields_autoplaced yes)
@@ -2684,7 +2684,7 @@
 		)
 		(uuid "faf827a7-a169-4103-981d-1f19a8aed7b5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 63.5824 20.32 0)
+			(at 63.7638 20.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -5,28 +5,28 @@
 *                | S1
 *                | | GND
 *                | | | VDD
-*                | | | | S2
-*                | | | | | VSS
-*                | | | | | | IN
-*                | | | | | | | VL
+*                | | | | VL
+*                | | | | | IN
+*                | | | | | | VSS
+*                | | | | | | | S2
 *                | | | | | | | |
 .SUBCKT ADG419B  1 2 3 4 5 6 7 8
 *
 * SWITCH 1
 *
-MP1   20  7    8   8  PCNTRL  L=6E-6 W=100E-6
-MN1   20  7    3   3   NCNTRL  L=6E-6 W=70E-6
-IL1   7   3    500E-9
-C1    20  6    70P
+MP1   20  6    5   5  PCNTRL  L=6E-6 W=100E-6
+MN1   20  6    3   3   NCNTRL  L=6E-6 W=70E-6
+IL1   6   3    500E-9
+C1    20  7    70P
 MP2   21  22   4   4  PCNTRL  L=6E-6 W=20E-6
-MN2   21  22   6   6   NCNTRL  L=6E-6 W=20E-6
-C2    21  6    20P
-E1    22  26   POLY(2) (20,3) (8,3) 0 9 -4.5
-E2    26  0    POLY(2) (4,0) (6,0) 0 0.5 0.5
+MN2   21  22   7   7   NCNTRL  L=6E-6 W=20E-6
+C2    21  7    20P
+E1    22  26   POLY(2) (20,3) (5,3) 0 9 -4.5
+E2    26  0    POLY(2) (4,0) (7,0) 0 0.5 0.5
 MP3   1   24   2   4   PSW  L=6E-6 W=650E-6
-MN3   1   25   2   6    NSW  L=6E-6 W=300E-6
-EPN1  24  6    21  6   1
-ECN1  25  6    4  21  1
+MN3   1   25   2   7    NSW  L=6E-6 W=300E-6
+EPN1  24  4    21  7   -1
+ECN1  25  4    4  21  -1
 CS1   2   3    7.4E-12
 CD1   1   3    7.4E-12
 CSD1  1   2    1.3E-12
@@ -35,31 +35,31 @@ I2    4   1    20E-9
 *
 * SWITCH 2
 *
-MP4   30  7   8   8  PCNTRL  L=6E-6 W=100E-6
-MN4   30  7   3   3   NCNTRL  L=6E-6 W=70E-6
-IL2   7   3   500E-9
-C3    30  6   70P
+MP4   30  6   5   5  PCNTRL  L=6E-6 W=100E-6
+MN4   30  6   3   3   NCNTRL  L=6E-6 W=70E-6
+IL2   6   3   500E-9
+C3    30  7   70P
 MP5   31  32  4   4  PCNTRL  L=6E-6 W=20E-6
-MN5   31  32  6   6   NCNTRL  L=6E-6 W=20E-6
-C4    31  6   20P
-E3    32  36  POLY(2) (30,3) (8,3) 0 9 -4.5
-E4    36  0   POLY(2) (4,0) (6,0) 0 0.5 0.5
-MP6   1   34  5   4   PSW  L=6E-6 W=650E-6
-MN6   1   35  5   6    NSW  L=6E-6 W=300E-6
-EPN2  34  6   31  6   1
-ECN2  35  6   4  31  1
-CS2   5   3   7.4E-12
+MN5   31  32  7   7   NCNTRL  L=6E-6 W=20E-6
+C4    31  7   20P
+E3    32  36  POLY(2) (30,3) (5,3) 0 9 -4.5
+E4    36  0   POLY(2) (4,0) (7,0) 0 0.5 0.5
+MP6   1   34  8   4   PSW  L=6E-6 W=650E-6
+MN6   1   35  8   7    NSW  L=6E-6 W=300E-6
+EPN2  34  7   31  7   1
+ECN2  35  7   4  31  1
+CS2   8   3   7.4E-12
 CD2   1   3   7.4E-12
-CSD2  1   5   1.3E-12
-I3    4   5   20E-9
+CSD2  1   8   1.3E-12
+I3    4   8   20E-9
 I4    4   1   20E-9
 *
 * CROSSTALK CAPACITORS
 *
-CS12  2   5   0.09E-12
+CS12  2   8   0.09E-12
 *
-IDD   4   6    5E-6
-IL    8   3    5E-6
+IDD   4   7    5E-6
+IL    5   3    5E-6
 *
 .MODEL  PCNTRL  PMOS(VTO=-2 RD=0.1 RS=0.1)
 .MODEL  NCNTRL  NMOS(VTO=1 RD=.1 RS=.1)
@@ -72,4 +72,3 @@ IL    8   3    5E-6
 + CGDO=172.6E-12 CGBO=69.1E-12 CJ=170E-6
 + CJSW=298E-6 JS=2.7E-6 KF=3.6E-29 AF=1)
 .ENDS ADG419B
-
