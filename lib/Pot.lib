@@ -28,3 +28,10 @@
         R23 2 3 {r2}
 .ENDS
 
+
+.SUBCKT DUAL_POT_B 1 2 3 4 5 6 PARAMS: r=10k pos=0.5
+
+XPOT1 1 2 3 POT_B r={r} pos={pos}
+XPOT2 4 5 6 POT_B r={r} pos={pos}
+
+.ENDS

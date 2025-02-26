@@ -24,7 +24,7 @@ signal_uniform = interpolator(time_uniform)
 
 # Normalize the interpolated signal to 16-bit PCM range (-32768 to 32767)
 # signal_uniform = signal_uniform / np.max(np.abs(signal_uniform))  # Normalize between -1 and 1
-signal_int16 = (signal_uniform *1.5 * 32767).astype(np.int16)
+signal_int16 = (signal_uniform * 32767).astype(np.int16)
 
 # Save to WAV
 wav_file = "output.wav"
