@@ -40,16 +40,6 @@
           "color": "rgb(228, 26, 28)",
           "signal": "V(C_CAB_OUT) (gain)",
           "trace_type": 521
-        },
-        {
-          "color": "rgb(252, 141, 98)",
-          "signal": "V(Net-_C46-Pad1_) (phase)",
-          "trace_type": 517
-        },
-        {
-          "color": "rgb(252, 141, 98)",
-          "signal": "V(Net-_C46-Pad1_) (gain)",
-          "trace_type": 521
         }
       ]
     },
