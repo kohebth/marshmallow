@@ -1,1 +1,3 @@
-MAX9722 headphone
+MAX9722 headphone (16ohm)
+TDA1308 headphone (16ohm)
+LM1875 speaker (4-8ohm)
