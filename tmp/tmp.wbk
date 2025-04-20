@@ -10,7 +10,7 @@
       ],
       "dottedSecondary": true,
       "fixedY1scale": {
-        "max": 10.0,
+        "max": 20.0,
         "min": -60.0
       },
       "margins": {
@@ -24,21 +24,25 @@
       "traces": [
         {
           "color": "rgb(228, 26, 28)",
-          "signal": "V(IN) (gain)",
-          "trace_type": 521
-        },
-        {
-          "color": "rgb(77, 175, 74)",
-          "signal": "V(Net-_Q1-S_) (phase)",
+          "signal": "V(Net-_U1B--_) (phase)",
           "trace_type": 517
         },
         {
-          "color": "rgb(77, 175, 74)",
-          "signal": "V(Net-_Q1-S_) (gain)",
+          "color": "rgb(228, 26, 28)",
+          "signal": "V(Net-_U1B--_) (gain)",
           "trace_type": 521
         },
         {
           "color": "rgb(55, 126, 184)",
+          "cursor2": {
+            "position": 1723.6283894273483,
+            "x_format": "3~Hz",
+            "y_format": "3~dB"
+          },
+          "cursorD": {
+            "x_format": "3~s",
+            "y_format": "3~V"
+          },
           "signal": "V(OUT) (gain)",
           "trace_type": 521
         }
@@ -47,11 +51,9 @@
     {
       "analysis": "TRAN",
       "commands": [
-        ".tran 10u 10m",
+        ".tran 10u 20m",
         ".kicad adjustpaths",
-        ".save all",
-        ".probe alli",
-        ".probe allp"
+        ".save all"
       ],
       "dottedSecondary": true,
       "margins": {
@@ -64,31 +66,36 @@
       "showGrid": true,
       "traces": [
         {
-          "color": "rgb(152, 78, 163)",
-          "signal": "V(IN)",
+          "color": "rgb(247, 129, 191)",
+          "signal": "V(Net-_U1A-C_)",
           "trace_type": 257
         },
         {
-          "color": "rgb(77, 175, 74)",
-          "signal": "V(OUT)",
+          "color": "rgb(255, 127, 0)",
+          "signal": "V(Net-_U1C-VDD_)",
+          "trace_type": 257
+        },
+        {
+          "color": "rgb(255, 255, 51)",
+          "signal": "V(Q1)",
+          "trace_type": 257
+        },
+        {
+          "color": "rgb(166, 86, 40)",
+          "signal": "V(Q_1)",
           "trace_type": 257
         }
       ]
     },
     {
-      "analysis": "FFT",
+      "analysis": "DC",
       "commands": [
-        "linearize V(IN) V(OUT)\nfft V(IN) V(OUT)",
+        ".dc V4 0 100k 2k",
         ".kicad adjustpaths",
         ".save all",
-        ".probe alli",
-        ".probe allp"
+        ".probe alli"
       ],
       "dottedSecondary": true,
-      "fixedY1scale": {
-        "max": 0.0,
-        "min": -100.0
-      },
       "margins": {
         "bottom": 45,
         "left": 70,
@@ -97,18 +104,7 @@
       },
       "measurements": [],
       "showGrid": true,
-      "traces": [
-        {
-          "color": "rgb(55, 126, 184)",
-          "signal": "V(IN)",
-          "trace_type": 513
-        },
-        {
-          "color": "rgb(152, 78, 163)",
-          "signal": "V(OUT)",
-          "trace_type": 513
-        }
-      ]
+      "traces": []
     }
   ],
   "user_defined_signals": [],
