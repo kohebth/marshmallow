@@ -10,8 +10,8 @@
       ],
       "dottedSecondary": true,
       "fixedY1scale": {
-        "max": 60.0,
-        "min": -70.0
+        "max": 64.0,
+        "min": -32.0
       },
       "margins": {
         "bottom": 45,
@@ -23,26 +23,17 @@
       "showGrid": true,
       "traces": [
         {
-          "color": "rgb(166, 216, 84)",
-          "cursor2": {
-            "position": 2076.214948023283,
-            "x_format": "3~Hz",
-            "y_format": "3~dB"
-          },
-          "cursorD": {
-            "x_format": "3~Hz",
-            "y_format": "3~dB"
-          },
-          "signal": "V(CAB) (gain)",
+          "color": "rgb(228, 26, 28)",
+          "signal": "V(BUF) (gain)",
           "trace_type": 521
         },
         {
-          "color": "rgb(255, 217, 47)",
+          "color": "rgb(255, 255, 51)",
           "signal": "V(CH1) (gain)",
           "trace_type": 521
         },
         {
-          "color": "rgb(229, 196, 148)",
+          "color": "rgb(77, 175, 74)",
           "signal": "V(CH2) (gain)",
           "trace_type": 521
         },
@@ -57,23 +48,13 @@
           "trace_type": 521
         },
         {
-          "color": "rgb(228, 26, 28)",
-          "signal": "V(Net-_C13-Pad1_) (phase)",
-          "trace_type": 517
-        },
-        {
-          "color": "rgb(228, 26, 28)",
-          "signal": "V(Net-_C13-Pad1_) (gain)",
+          "color": "rgb(231, 138, 195)",
+          "signal": "V(SED) (gain)",
           "trace_type": 521
         },
         {
           "color": "rgb(55, 126, 184)",
-          "signal": "V(Net-_U2A-+_) (phase)",
-          "trace_type": 517
-        },
-        {
-          "color": "rgb(55, 126, 184)",
-          "signal": "V(Net-_U2A-+_) (gain)",
+          "signal": "V(XLR+) (gain)",
           "trace_type": 521
         }
       ]
@@ -81,46 +62,10 @@
     {
       "analysis": "TRAN",
       "commands": [
-        ".tran 40u 40m",
-        ".kicad adjustpaths",
-        ".save all"
+        ".tran 10u 3 0",
+        ".kicad adjustpaths"
       ],
       "dottedSecondary": true,
-      "margins": {
-        "bottom": 45,
-        "left": 70,
-        "right": 70,
-        "top": 30
-      },
-      "measurements": [],
-      "showGrid": true,
-      "traces": [
-        {
-          "color": "rgb(255, 127, 0)",
-          "signal": "V(CHN1)",
-          "trace_type": 257
-        },
-        {
-          "color": "rgb(55, 126, 184)",
-          "signal": "V(CHN2)",
-          "trace_type": 257
-        }
-      ]
-    },
-    {
-      "analysis": "FFT",
-      "commands": [
-        "linearize V(CAB) V(CH1) V(CH2) V(CHN1) V(CHN2) V(IN)\nfft V(CAB) V(CH1) V(CH2) V(CHN1) V(CHN2) V(IN)",
-        ".kicad adjustpaths",
-        ".save all",
-        ".probe alli",
-        ".probe allp"
-      ],
-      "dottedSecondary": true,
-      "fixedY1scale": {
-        "max": 30.0,
-        "min": -120.0
-      },
       "margins": {
         "bottom": 45,
         "left": 70,
@@ -132,16 +77,53 @@
       "traces": [
         {
           "color": "rgb(228, 26, 28)",
-          "signal": "V(CAB)",
-          "trace_type": 513
-        },
+          "signal": "V(XLR+)",
+          "trace_type": 257
+        }
+      ]
+    },
+    {
+      "analysis": "FFT",
+      "commands": [
+        "linearize V(CHN1) V(CHN2)\nfft V(CHN1) V(CHN2)",
+        ".kicad adjustpaths",
+        ".save all"
+      ],
+      "dottedSecondary": true,
+      "fixedY1scale": {
+        "max": 10.0,
+        "min": -80.0
+      },
+      "margins": {
+        "bottom": 45,
+        "left": 70,
+        "right": 70,
+        "top": 30
+      },
+      "measurements": [],
+      "showGrid": true,
+      "traces": [
         {
-          "color": "rgb(152, 78, 163)",
+          "color": "rgb(77, 175, 74)",
           "signal": "V(CHN1)",
           "trace_type": 513
         },
         {
-          "color": "rgb(255, 127, 0)",
+          "color": "rgb(152, 78, 163)",
+          "cursor1": {
+            "position": 517.0309377441073,
+            "x_format": "3~Hz",
+            "y_format": "3~dB"
+          },
+          "cursor2": {
+            "position": 2362.560871205857,
+            "x_format": "3~Hz",
+            "y_format": "3~dB"
+          },
+          "cursorD": {
+            "x_format": "3~Hz",
+            "y_format": "3~dB"
+          },
           "signal": "V(CHN2)",
           "trace_type": 513
         }

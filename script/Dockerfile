@@ -27,7 +27,9 @@ RUN mkdir -p /usr/src \
     && ./autogen.sh \
     && ./configure \
     && make \
-    && make install
+    && make install DESTDIR=/appimage-root
+
+RUN ldd /appimage-root/usr/local/bin/ngspice
 
 # Set Ngspice as default command
 ENTRYPOINT ["ngspice"]

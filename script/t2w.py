@@ -27,7 +27,7 @@ signal_uniform = interpolator(time_uniform)
 signal_int16 = (signal_uniform * 32767).astype(np.int16)
 
 # Save to WAV
-wav_file = "debug_noise2.wav"
+wav_file = "cuchillthoi/sink02.wav"
 wav.write(wav_file, sample_rate, signal_int16)
 
 print(f"Saved {wav_file} successfully!")

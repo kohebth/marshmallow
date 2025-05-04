@@ -2,7 +2,7 @@ import numpy as np
 import scipy.io.wavfile as wav
 
 # Load WAV file
-wav_file = "riffstrum.wav"  # Replace with your WAV filename
+wav_file = "cuchillthoi/raw.wav"  # Replace with your WAV filename
 sample_rate, signal = wav.read(wav_file)
 
 # Convert to mono if stereo
