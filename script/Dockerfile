@@ -1,36 +1,58 @@
-FROM alpine:latest
-
-LABEL maintainer="Andreas Karlsson <andreas@kodbruket.se>"
+FROM ubuntu:22.04
 
 ENV NGSPICE_VERSION=43
 
-RUN echo $NGSPICE_VERSION
+RUN echo v_ngspice=$NGSPICE_VERSION
+RUN echo n_core=$(nproc)
 
-RUN apk add --no-cache --virtual .build-deps \
-    autoconf \
-    automake \
-    bison \
-    curl \
-    flex \
-    g++ \
-    readline-dev \
-    libx11-dev \
-    libxaw-dev \
-    libtool \
-    make
+RUN apt update
 
-RUN curl -fSL https://github.com/imr/ngspice/archive/ngspice-$NGSPICE_VERSION.tar.gz -o ngspice.tar.gz 
+RUN apt install -y \
+  build-essential libxaw7-dev libreadline-dev libfftw3-dev bison flex \
+  libx11-dev libtool libgd-dev automake git pkg-config wget curl
+
+RUN curl -fSL https://github.com/imr/ngspice/archive/ngspice-$NGSPICE_VERSION.tar.gz -o ngspice.tar.gz
+
+# --prefix=/ \                         # Install path
+# --enable-xspice \                    # Enable XSPICE interface (for .cm files)
+# --enable-cider \                     # Enable CIDER (mixed device/circuit simulation)
+# --enable-openmp \                    # Enable OpenMP support (for multithreading)
+# --enable-ps \                        # Enable plotting using PostScript
+# --enable-predictor \                 # Enable new predictor algorithm (experimental)
+# --enable-debug \                     # Enable debugging support
+# --enable-shared \                    # Build shared libraries
+# --enable-static \                    # Build static libraries
+# --enable-readline \                  # Enable readline support for CLI
+# --disable-debug \                    # Disable debug code for smaller build
+# --with-readline=yes \                # Force readline usage
+# --with-x \                           # Enable GUI (X11) plotting support
+# --with-ngshared \                    # Build as libngspice shared library (for embedding)
+# --with-editline=no \                 # Don't use editline (alternative to readline)
+
 RUN mkdir -p /usr/src \
     && tar -zxC /usr/src -f ngspice.tar.gz \
     && rm ngspice.tar.gz \
     && cd /usr/src/ngspice-ngspice-$NGSPICE_VERSION \
     && ./autogen.sh \
     && ./configure \
-    && make \
-    && make install DESTDIR=/appimage-root
+        --prefix=/opt/ngspice/43 \
+	--enable-relpath \
+        --enable-xspice \
+        --enable-cider \
+        --enable-openmp \
+        --enable-ps \
+        --enable-predictor \
+        --enable-readline \
+        --disable-debug \
+	--enable-klu \
+        --with-readline=yes \
+        --with-x \
+        --with-editline=no \
+    && make -j$(nproc) \
+    && make install
 
-RUN ldd /appimage-root/usr/local/bin/ngspice
+#RUN ldd /appimage-root/usr/local/bin/ngspice
 
 # Set Ngspice as default command
-ENTRYPOINT ["ngspice"]
+ENTRYPOINT ["/usr/bin/bash"]
 

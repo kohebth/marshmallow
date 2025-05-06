@@ -1,0 +1,2 @@
+alias ngspice=/opt/ngspice/43/bin/ngspice
+alias wsig=../tools/wsig

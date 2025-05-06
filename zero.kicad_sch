@@ -4111,25 +4111,6 @@
 		)
 		(uuid b46e2638-7062-4c9c-8c20-9289e7fec607)
 	)
-	(text_box ".options method=gear reltol=1e-3 abstol=1e-6 vntol=1e-6\n.probe V(XLR+)"
-		(exclude_from_sim no)
-		(at 100.33 181.61 0)
-		(size 69.215 5.715)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "176910ec-5090-4e15-b70f-8933baa6edc1")
-	)
 	(label "VCC"
 		(at 247.65 149.86 0)
 		(effects
@@ -4646,7 +4627,7 @@
 	)
 	(global_label "IN"
 		(shape output)
-		(at 134.62 151.13 90)
+		(at 121.92 151.13 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4656,7 +4637,7 @@
 		)
 		(uuid "b08a8a11-0626-45b0-957b-d78c45b4c059")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 134.62 146.2095 90)
+			(at 121.92 146.2095 90)
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -5130,7 +5130,7 @@
 		)
 		(uuid "ff3a218a-905f-4a47-b544-ad246af4438b")
 	)
-	(text_box ".param DSTGAIN = 0.45\n.param DSTLOW = 0.5\n.param DSTHIGH = 0.65\n.param DSTMID = 0.5\n.param DSTFREQ = 0.9\n.param DSTVOL = 0.72"
+	(text_box ".param DSTGAIN = 0.0\n.param DSTLOW = 0.5\n.param DSTHIGH = 0.65\n.param DSTMID = 0.5\n.param DSTFREQ = 0.9\n.param DSTVOL = 0.72"
 		(exclude_from_sim no)
 		(at 120.65 177.165 0)
 		(size 30.48 13.97)

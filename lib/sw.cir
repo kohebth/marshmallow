@@ -1,0 +1,5 @@
+.subckt SWITCH IN OUT
+
+R0 IN OUT 1M
+
+.ends

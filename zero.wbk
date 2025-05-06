@@ -62,7 +62,7 @@
     {
       "analysis": "TRAN",
       "commands": [
-        ".tran 10u 3 0",
+        ".tran 10u 8 0",
         ".kicad adjustpaths"
       ],
       "dottedSecondary": true,

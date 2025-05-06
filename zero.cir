@@ -6,228 +6,228 @@
 .include "/home/duync/personal/NotAnAmp/lib/Pot.lib"
 .include "/home/duync/personal/NotAnAmp/lib/TL07x.cir"
 .include "/home/duync/personal/NotAnAmp/lib/afs.cir"
-.options method=gear reltol=1e-3 abstol=1e-6 vntol=1e-6
-.probe V(XLR+)
-.print tran V(XLR+)
-.param CLNGAIN = 0.99
-.param CLNSHAPE = 0.5
-.param CLNVOL = 0.75
-.param DSTGAIN = 0.45
-.param DSTLOW = 0.65
-.param DSTHIGH = 0.65
-.param DSTMID = 0.5
-.param DSTFREQ = 0.9
-.param DSTVOL = 0.7
-.param CABHIGHRES = 0.75
-.param CABMIDRES = 0.45
-.param CABRESONATE = 0.8
-.param CABSIZE = 0.5
-.param CABPUNCH = 0.1
-.param CABVOL = 0.7
-R71 VCC +9V 10
-R72 VREF VCC 10k
+.param CLNGAIN = .3
+.param CLNSHAPE = 1.
+.param CLNVOL = .6
+.param DSTGAIN = .45
+.param DSTLOW = .5
+.param DSTHIGH = .65
+.param DSTMID = .5
+.param DSTFREQ = .9
+.param DSTVOL = .72
+.param CABHIGHRES = .75
+.param CABMIDRES = .45
+.param CABRESONATE = .8
+.param CABSIZE = .5
+.param CABPUNCH = .1
+.param CABVOL = .7
+R83 VREF Net-_Q7-D_ 1Meg
+C59 Net-_Q6-D_ CHN1 1u
+R80 VREF Net-_Q6-D_ 1Meg
+JQ5 Net-_Q5-D_ Net-_D7-A_ CH2 MMBFJ113
+D7 SW2 Net-_D7-A_ 1N4148W
+C61 Net-_Q7-D_ CHN2 1u
+R79 VREF CH2 1Meg
+R78 VREF CH1 1Meg
+JQ4 Net-_Q4-D_ Net-_D8-A_ CH1 MMBFJ113
+D8 SW1 Net-_D8-A_ 1N4148W
+R92 GND SED 10k
+C64 SW3 VCC 4.7n
+D11 SW3 Net-_D11-A_ 1N4148W
+JQ7 Net-_Q7-D_ Net-_D10-A_ Net-_Q6-S_ MMBFJ113
+R102 SW3 VCC 1Meg
+R101 SW2 GND 1Meg
+R100 SW1 VCC 1Meg
+C62 SW2 GND 4.7n
+D10 SW2 Net-_D10-A_ 1N4148W
+JQ6 Net-_Q6-D_ Net-_D9-A_ Net-_Q6-S_ MMBFJ113
+R75 Net-_U1B-+_ Net-_C70-Pad1_ 10k
+R82 VREF Net-_Q6-S_ 1Meg
+JQ8 Net-_Q8-D_ Net-_D11-A_ Net-_Q8-S_ MMBFJ113
+C71 Net-_C65-Pad2_ SED 10u
+R91 Net-_C65-Pad2_ Net-_Q8-S_ 10k
+C65 Net-_Q8-S_ Net-_C65-Pad2_ 10p
+R88 Net-_Q8-S_ Net-_R3-Pad1_ 100k
+D9 SW1 Net-_D9-A_ 1N4148W
+C60 SW1 GND 4.7n
+R85 Net-_U1B-+_ Net-_R3-Pad1_ 10k
+R3 Net-_R3-Pad1_ Net-_C63-Pad2_ 22k
+R5 Net-_R3-Pad1_ Net-_Q8-D_ 10k
+XU1 BUF BUF Net-_U1A-+_ GND Net-_U1B-+_ Net-_Q8-S_ Net-_C65-Pad2_ VCC NE5532
+C63 GND Net-_C63-Pad2_ 3.3n
+R81 VREF Net-_U1B-+_ 1Meg
+C70 Net-_C70-Pad1_ Net-_Q6-S_ 10u
+C57 Net-_Q4-D_ BUF 1u
+R76 VREF Net-_Q4-D_ 100k
+C58 Net-_Q5-D_ BUF 1u
+R77 VREF Net-_Q5-D_ 100k
+XV2 IN GND FSIG
+V1 +9V GND DC 9
+R2 Net-_C1-Pad1_ VREF 470k
+C2 Net-_U1A-+_ GND 1n
+R1 IN GND 1Meg
+R67 Net-_C53-Pad2_ XLR+ 220
 R73 GND VREF 10k
 C55 VCC GND 100u
 XU6 Net-_U6A--_ Net-_U6A--_ CAB GND Net-_U6B-+_ VREF Net-_C54-Pad1_ VCC NE5532
-XU1 BUF Net-_Q8-D_ Net-_U1A-+_ GND Net-_U1B-+_ Net-_U1B--_ Net-_U1B--_ VCC TL072
-R67 Net-_C53-Pad2_ XLR+ 220
-C58 BUF Net-_Q5-D_ 1u
-C53 Net-_U6A--_ Net-_C53-Pad2_ 1u
-D7 SW2 Net-_D7-A_ 1N4148W
-R69 GND XLR+ 10k
-R64 Net-_U6B-+_ Net-_C54-Pad1_ 470
-R66 GND Net-_C54-Pad1_ 100k
-C54 Net-_C54-Pad1_ Net-_C54-Pad2_ 1u
-R70 GND XLR- 10k
-R68 Net-_C54-Pad2_ XLR- 220
-R65 GND Net-_U6A--_ 100k
-D10 SW2 Net-_D10-A_ 1N4148W
-R77 VREF Net-_Q5-D_ 1Meg
-JQ7 Net-_Q7-D_ Net-_D10-A_ Net-_Q6-S_ MMBFJ113
-R85 VREF Net-_Q6-S_ 1Meg
-C62 SW2 GND 4.7n
-JQ5 Net-_Q5-D_ Net-_D7-A_ CH2 MMBFJ113
-R79 VREF CH2 1Meg
-C61 Net-_Q7-D_ CHN2 100n
-R83 VREF Net-_Q7-D_ 1Meg
-R5 BUF Net-_Q8-D_ 100k
-C2 Net-_U1A-+_ GND 1n
-C63 GND Net-_C63-Pad2_ 4.7n
-JQ8 Net-_Q8-D_ Net-_D11-A_ BUF MMBFJ113
-R3 Net-_C63-Pad2_ Net-_Q8-D_ 22k
-D11 SW3 Net-_D11-A_ 1N4148W
-R2 Net-_C1-Pad1_ VREF 470k
-R4 Net-_U1A-+_ Net-_C1-Pad1_ 10k
-C1 Net-_C1-Pad1_ IN 22n
-R76 VREF Net-_Q4-D_ 1Meg
-D8 SW1 Net-_D8-A_ 1N4148W
-JQ4 Net-_Q4-D_ Net-_D8-A_ CH1 MMBFJ113
-C57 BUF Net-_Q4-D_ 1u
-C71 Net-_U1B-+_ Net-_Q6-S_ 1u
-R1 IN GND 1Meg
-R100 SW1 GND 1Meg
-R86 VREF Net-_U1B-+_ 1Meg
-C65 Net-_U1B--_ SED 1u
-R88 GND SED 10k
-C60 SW1 GND 4.7n
-D9 SW1 Net-_D9-A_ 1N4148W
-JQ6 Net-_Q6-D_ Net-_D9-A_ Net-_Q6-S_ MMBFJ113
-R82 VREF Net-_Q6-S_ 1Meg
-R80 VREF Net-_Q6-D_ 1Meg
-C59 Net-_Q6-D_ CHN1 100n
-R78 VREF CH1 1Meg
+R72 VREF VCC 10k
+R71 VCC +9V 10
 C66 GND VCC 220n
 C56 VREF GND 47u
+R4 Net-_U1A-+_ Net-_C1-Pad1_ 10k
+C1 Net-_C1-Pad1_ IN 22n
+R64 Net-_U6B-+_ Net-_C54-Pad1_ 470
 R63 Net-_U6A--_ Net-_U6B-+_ 470
-R102 SW3 GND 1Meg
-R101 SW2 VCC 1Meg
-C73 SW3 GND 4.7n
-XV2 IN GND FSIG
-V1 +9V GND DC 9 
-V3 unconnected-_V3-Pad1_ GND DC 0 SIN( 0 100m 1k 0 0 0 ) AC 1  
-C8 Net-_C10-Pad1_ Net-_C8-Pad2_ 22n
-R10 Net-_C8-Pad2_ VREF 15k
-C10 Net-_C10-Pad1_ Net-_C10-Pad2_ 22n
-R9 Net-_C10-Pad1_ Net-_D1-K_ 56k
-D2 Net-_D1-A_ Net-_D1-K_ 1N4148W
-C7 Net-_D1-K_ Net-_D1-A_ 220p
-XRV2 Net-_C10-Pad2_ Net-_C8-Pad2_ VREF Net-_C10-Pad2_ Net-_U2B-+_ Net-_C9-Pad2_ DUAL_POT_B r=1Meg pos={CLNSHAPE}
-R92 VREF Net-_C72-Pad1_ 47k
-XRV3 GND CHN1 Net-_C70-Pad1_ POT_A r=1Meg pos={CLNVOL}
-XU2 Net-_D1-K_ Net-_D1-A_ Net-_U2A-+_ GND Net-_U2B-+_ Net-_U2B--_ Net-_C70-Pad2_ VCC TL072
-C70 Net-_C70-Pad1_ Net-_C70-Pad2_ 1u
-R91 Net-_C70-Pad2_ Net-_U2B--_ 100k
+R65 GND Net-_U6A--_ 100k
+R66 GND Net-_C54-Pad1_ 100k
+C54 Net-_C54-Pad1_ Net-_C54-Pad2_ 1u
+R68 Net-_C54-Pad2_ XLR- 220
+R70 GND XLR- 10k
+C53 Net-_U6A--_ Net-_C53-Pad2_ 1u
+R69 GND XLR+ 10k
 D1 Net-_D1-K_ Net-_D1-A_ 1N4148W
-XRV1 Net-_D1-A_ Net-_D1-K_ Net-_D1-K_ POT_A r=500k pos={CLNGAIN}
-R87 VREF Net-_U2B-+_ 1Meg
-R11 Net-_U2B-+_ Net-_C9-Pad2_ 4.7k
-C72 Net-_C72-Pad1_ Net-_U2B--_ 10n
-C9 Net-_D1-K_ Net-_C9-Pad2_ 47p
-C4 CH1 Net-_U2A-+_ 100n
-R6 Net-_U2A-+_ VREF 1Meg
-R8 Net-_C6-Pad1_ Net-_D1-A_ 8.2k
-C5 Net-_C5-Pad1_ GND 150n
-R7 Net-_C5-Pad1_ Net-_D1-A_ 10k
-C6 Net-_C6-Pad1_ GND 10n
-XU7 VRHG VRHG Net-_U7A-+_ GND Net-_U7B-+_ Net-_U7B--_ Net-_U7B--_ VCC TL072
-XU3 Net-_C13-Pad1_ Net-_U3A--_ Net-_U3A-+_ VCC Net-_U3B-+_ Net-_D3-K_ Net-_D3-A_ GEQ Net-_U3C--_ Net-_U3C-+_ GND VREF Net-_U3D--_ Net-_C27-Pad1_ TL074
-C68 VCC GND 100n
-XRV4 Net-_D3-K_ Net-_D3-A_ Net-_D3-A_ POT_A r=250k pos={DSTGAIN}
-R41 Net-_R41-Pad1_ Net-_U4B--_ 1k
-R40 Net-_R40-Pad1_ Net-_U4B-+_ 1k
-XRV6 Net-_R40-Pad1_ Net-_R39-Pad1_ Net-_R41-Pad1_ POT_B r=20k pos={DSTHIGH}
-XRV5 Net-_R35-Pad2_ Net-_C28-Pad2_ Net-_R36-Pad2_ POT_B r=20k pos={DSTLOW}
-R35 Net-_U4B-+_ Net-_R35-Pad2_ 1k
-C28 Net-_C28-Pad1_ Net-_C28-Pad2_ 220n
-R36 Net-_U4B--_ Net-_R36-Pad2_ 100k
-R37 Net-_C28-Pad1_ Net-_U4A--_ 2.2k
-XU4 Net-_U4A--_ Net-_U4A--_ Net-_U4A-+_ VCC Net-_U4B-+_ Net-_U4B--_ Net-_C31-Pad1_ Net-_C33-Pad1_ Net-_U4C--_ Net-_U4C-+_ GND Net-_U4D-+_ Net-_U4D--_ Net-_U4D--_ TL074
-C30 GND Net-_C30-Pad2_ 47n
-R39 Net-_R39-Pad1_ Net-_C30-Pad2_ 2.2k
-R45 Net-_U4C--_ Net-_C33-Pad1_ 47k
-XRV9 GND CHN2 Net-_C35-Pad1_ POT_A r=50k pos={DSTVOL}
-C35 Net-_C35-Pad1_ Net-_C33-Pad1_ 10u
-C33 Net-_C33-Pad1_ Net-_U4C--_ 100p
+C6 Net-_D1-A_ Net-_D1-K_ 100p
+XU2 Net-_D1-K_ Net-_D1-A_ Net-_U2A-+_ GND Net-_U2B-+_ Net-_U2B--_ Net-_C10-Pad1_ VCC TL072
+C5 Net-_D1-A_ Net-_C5-Pad2_ 47n
+R8 Net-_R8-Pad1_ Net-_D1-A_ 47k
+XRV1 Net-_R8-Pad1_ Net-_D1-K_ Net-_D1-K_ POT_A r=500k pos={CLNGAIN}
+D2 Net-_D1-A_ Net-_D1-K_ 1N4148W
+R7 GND Net-_C5-Pad2_ 4.7k
+R6 VREF Net-_U2A-+_ 10k
+XRV3 GND CHN1 Net-_C3-Pad2_ POT_A r=50k pos={CLNVOL}
+C3 Net-_C10-Pad1_ Net-_C3-Pad2_ 10u
+C9 Net-_C8-Pad2_ Net-_C9-Pad2_ 22n
+R84 Net-_R84-Pad1_ Net-_U2B--_ 15k
+C8 Net-_C8-Pad1_ Net-_C8-Pad2_ 22n
+R10 Net-_C8-Pad1_ VREF 15k
+XRV16 VREF VREF Net-_R84-Pad1_ POT_B r=10k pos=0.5
+XRV2 Net-_C9-Pad2_ Net-_C8-Pad1_ VREF Net-_C9-Pad2_ Net-_U2B-+_ Net-_C7-Pad2_ DUAL_POT_B r=1Meg pos={CLNSHAPE}
+R74 Net-_U2B-+_ VREF 1Meg
+C4 CH1 Net-_U2A-+_ 1u
+R9 Net-_C8-Pad2_ Net-_D1-K_ 56k
+C7 Net-_D1-K_ Net-_C7-Pad2_ 47p
+R11 Net-_C7-Pad2_ Net-_U2B-+_ 4.7k
+R87 Net-_C10-Pad1_ Net-_U2B--_ 100k
+C10 Net-_C10-Pad1_ Net-_U2B--_ 100p
 R16 GND Net-_Q1-E_ 10k
-R14 Net-_U3A--_ Net-_C13-Pad1_ 220k
 Q1 VCC Net-_Q1-B_ Net-_Q1-E_ 2SC1815
 C14 Net-_U3A--_ Net-_C12-Pad2_ 27n
 R15 Net-_C12-Pad2_ Net-_Q1-E_ 2.2k
 C12 Net-_Q1-B_ Net-_C12-Pad2_ 10n
 R13 Net-_Q1-B_ VREF 47k
-C13 Net-_C13-Pad1_ Net-_U3A--_ 100p
-C16 Net-_C15-Pad2_ Net-_U3B-+_ 33n
-C15 VREF Net-_C15-Pad2_ 47n
-R18 VREF Net-_C15-Pad2_ 10k
-R17 Net-_C15-Pad2_ Net-_C13-Pad1_ 10k
-C11 CH2 Net-_U3A-+_ 15n
-R12 VREF Net-_U3A-+_ 100k
+R42 Net-_U4B--_ Net-_C31-Pad1_ 51k
+C31 Net-_C31-Pad1_ Net-_U4B--_ 10p
+C32 Net-_C32-Pad1_ Net-_C31-Pad1_ 10u
+XU4 Net-_U4A--_ Net-_U4A--_ Net-_U4A-+_ VCC Net-_U4B-+_ Net-_U4B--_ Net-_C31-Pad1_ Net-_C33-Pad2_ Net-_U4C--_ Net-_U4C-+_ GND Net-_U4D-+_ Net-_U4D--_ Net-_U4D--_ TL074
+R40 Net-_R40-Pad1_ Net-_U4B-+_ 1k
+XRV6 Net-_R40-Pad1_ Net-_R39-Pad1_ Net-_R41-Pad1_ POT_B r=20k pos={DSTHIGH}
+R41 Net-_R41-Pad1_ Net-_U4B--_ 1k
+XRV7 Net-_R48-Pad2_ Net-_U4D-+_ Net-_R49-Pad2_ POT_B r=20k pos={DSTMID}
+C30 GND Net-_C30-Pad2_ 47n
+R39 Net-_R39-Pad1_ Net-_C30-Pad2_ 2.2k
+C68 VCC GND 100n
+C17 Net-_C17-Pad1_ GND 10u
+D3 Net-_D3-K_ Net-_D3-A_ 1N4148W
+XRV4 Net-_D3-K_ Net-_D3-A_ Net-_D3-A_ POT_A r=250k pos={DSTGAIN}
+D4 Net-_D3-A_ Net-_D3-K_ 1N4148W
 R33 Net-_U3D--_ Net-_C27-Pad1_ 22k
-R34 Net-_C27-Pad1_ Net-_U4B-+_ 51k
+XU3 Net-_C13-Pad1_ Net-_U3A--_ Net-_U3A-+_ VCC Net-_U3B-+_ Net-_D3-K_ Net-_D3-A_ GEQ Net-_U3C--_ Net-_U3C-+_ GND VREF Net-_U3D--_ Net-_C27-Pad1_ TL074
 R32 GEQ Net-_U3D--_ 22k
+R34 Net-_C27-Pad1_ Net-_U4B-+_ 51k
+C27 Net-_C27-Pad1_ Net-_U3D--_ 10p
 R38 Net-_U4A-+_ VREF 100k
 C29 Net-_U4A-+_ Net-_C28-Pad1_ 47n
-C27 Net-_C27-Pad1_ Net-_U3D--_ 10p
-D3 Net-_D3-K_ Net-_D3-A_ 1N4148W
-R19 Net-_U3B-+_ VRHG 100k
+C28 Net-_C28-Pad1_ Net-_C28-Pad2_ 220n
+R37 Net-_C28-Pad1_ Net-_U4A--_ 2.2k
+R35 Net-_U4B-+_ Net-_R35-Pad2_ 1k
+XRV5 Net-_R35-Pad2_ Net-_C28-Pad2_ Net-_R36-Pad2_ POT_B r=20k pos={DSTLOW}
+R36 Net-_U4B--_ Net-_R36-Pad2_ 1k
+R14 Net-_U3A--_ Net-_C13-Pad1_ 220k
+C15 VREF Net-_C15-Pad2_ 47n
+R17 Net-_C15-Pad2_ Net-_C13-Pad1_ 10k
+C13 Net-_C13-Pad1_ Net-_U3A--_ 100p
+R12 VREF Net-_U3A-+_ 10k
+C11 CH2 Net-_U3A-+_ 150n
+C18 Net-_D3-A_ Net-_D3-K_ 47p
+R18 VREF Net-_C15-Pad2_ 10k
 R20 Net-_C17-Pad1_ Net-_D3-K_ 1k
-C17 Net-_C17-Pad1_ GND 10u
-R42 Net-_U4B--_ Net-_C31-Pad1_ 51k
-C32 Net-_C32-Pad1_ Net-_C31-Pad1_ 10u
-C31 Net-_C31-Pad1_ Net-_U4B--_ 10p
-R44 VREF Net-_U4C-+_ 1Meg
-R47 Net-_C37-Pad2_ Net-_R47-Pad2_ 2.2k
-C38 Net-_C33-Pad1_ Net-_C38-Pad2_ 1u
+C16 Net-_C15-Pad2_ Net-_U3B-+_ 33n
+R19 Net-_U3B-+_ VRHG 100k
+XU7 VRHG VRHG Net-_U7A-+_ GND Net-_U7B-+_ Net-_U7B--_ Net-_U7B--_ VCC TL072
+R49 Net-_C38-Pad2_ Net-_R49-Pad2_ 330
+C38 Net-_C33-Pad2_ Net-_C38-Pad2_ 1u
+R48 Net-_C32-Pad1_ Net-_R48-Pad2_ 330
 R43 Net-_C32-Pad1_ Net-_U4C--_ 47k
-C34 Net-_U4C-+_ Net-_C34-Pad2_ 100n
-C36 Net-_C34-Pad2_ GND 8.2n
-R46 GND Net-_R46-Pad2_ 2.2k
-XRV8 Net-_C34-Pad2_ Net-_C34-Pad2_ Net-_R46-Pad2_ Net-_C34-Pad2_ Net-_C34-Pad2_ Net-_R47-Pad2_ DUAL_POT_B r=50k pos={DSTFREQ}
-C25 Net-_Q3-B_ Net-_C25-Pad2_ 47n
-C26 Net-_U3C--_ Net-_C25-Pad2_ 220n
-R30 Net-_C25-Pad2_ Net-_Q3-E_ 470
-R27 Net-_C22-Pad2_ Net-_Q2-E_ 1k
-R29 VREF Net-_Q3-B_ 470k
-C24 Net-_U3C--_ Net-_C22-Pad2_ 15n
-R22 Net-_C21-Pad2_ Net-_D5-K_ 10k
+C37 Net-_U4D--_ Net-_C37-Pad2_ 22n
+D5 GND Net-_D5-K_ 1N4148W
 R21 Net-_D5-K_ Net-_C19-Pad2_ 2.2k
 C19 Net-_D3-A_ Net-_C19-Pad2_ 10u
-D6 GND Net-_D5-K_ 1N4148W
 R23 Net-_C20-Pad1_ Net-_C21-Pad2_ 4.7k
 C20 Net-_C20-Pad1_ GND 15n
-C21 Net-_U3C-+_ Net-_C21-Pad2_ 1u
-D5 Net-_D5-K_ GND 1N4148W
-R28 GND Net-_Q2-E_ 10k
-Q2 VCC Net-_Q2-B_ Net-_Q2-E_ 2SC1815
+D6 Net-_D5-K_ GND 1N4148W
+R22 Net-_C21-Pad2_ Net-_D5-K_ 10k
+R89 Net-_U7A-+_ VCC 10k
+R47 Net-_C37-Pad2_ Net-_R47-Pad2_ 2.2k
+XRV8 Net-_C34-Pad1_ Net-_C34-Pad1_ Net-_R46-Pad1_ Net-_C34-Pad1_ Net-_C34-Pad1_ Net-_R47-Pad2_ DUAL_POT_B r=50k pos={DSTFREQ}
+C36 Net-_C34-Pad1_ GND 8.2n
+C34 Net-_C34-Pad1_ Net-_U4C-+_ 100n
+C26 Net-_U3C--_ Net-_C25-Pad2_ 220n
+R30 Net-_C25-Pad2_ Net-_Q3-E_ 470
 R31 GND Net-_Q3-E_ 10k
 Q3 VCC Net-_Q3-B_ Net-_Q3-E_ 2SC1815
-C37 Net-_U4D--_ Net-_C37-Pad2_ 22n
-R49 Net-_C38-Pad2_ Net-_R49-Pad2_ 330
-XRV7 Net-_R48-Pad2_ Net-_U4D-+_ Net-_R49-Pad2_ POT_B r=20k pos={DSTMID}
-R48 Net-_C32-Pad1_ Net-_R48-Pad2_ 330
-R89 Net-_U7A-+_ VCC 10k
-R90 GND Net-_U7A-+_ 10k
-C67 Net-_U7A-+_ GND 100n
-C18 Net-_D3-K_ Net-_D3-A_ 47p
-D4 Net-_D3-A_ Net-_D3-K_ 1N4148W
-C23 GEQ Net-_U3C--_ 47p
+R29 VREF Net-_Q3-B_ 470k
+C25 Net-_Q3-B_ Net-_C25-Pad2_ 47n
+R28 GND Net-_Q2-E_ 10k
+R26 VREF Net-_Q2-B_ 47k
+C23 Net-_C23-Pad1_ Net-_Q2-B_ 1.5n
+Q2 VCC Net-_Q2-B_ Net-_Q2-E_ 2SC1815
+C24 Net-_U3C--_ Net-_C23-Pad1_ 15n
+R27 Net-_C23-Pad1_ Net-_Q2-E_ 1k
+C22 GEQ Net-_U3C--_ 47p
+R25 Net-_U3C--_ GEQ 3.3k
 R24 Net-_U3C-+_ VRHG 100k
-R26 Net-_U3C--_ GEQ 3.3k
-C22 Net-_Q2-B_ Net-_C22-Pad2_ 1.5n
-R25 Net-_Q2-B_ VREF 47k
-R60 Net-_U5C-+_ Net-_R60-Pad2_ 100k
+C21 Net-_U3C-+_ Net-_C21-Pad2_ 1u
+C67 Net-_U7A-+_ GND 100n
+R90 GND Net-_U7A-+_ 10k
+R46 Net-_R46-Pad1_ GND 2.2k
+R44 Net-_U4C-+_ VREF 1Meg
+C35 Net-_C33-Pad2_ Net-_C35-Pad2_ 10u
+XRV9 GND CHN2 Net-_C35-Pad2_ POT_A r=50k pos={DSTVOL}
+C33 Net-_U4C--_ Net-_C33-Pad2_ 100p
+R45 Net-_U4C--_ Net-_C33-Pad2_ 47k
+R52 Net-_C39-Pad1_ Net-_U7B-+_ 10k
+C42 Net-_U5A--_ Net-_C42-Pad2_ 4.7n
+C69 GND VCC 100n
 XU5 Net-_U5A--_ Net-_U5A--_ Net-_U5A-+_ VCC Net-_U5B-+_ Net-_U5B--_ Net-_U5B--_ Net-_U5C--_ Net-_U5C--_ Net-_U5C-+_ GND Net-_U5C--_ Net-_U5D--_ CAB TL074
-R59 Net-_U5C--_ Net-_C47-Pad2_ 4.7k
-C45 GND Net-_U5B-+_ 1n
-C46 Net-_U5B--_ Net-_C46-Pad2_ 10n
-XRV12 Net-_C46-Pad2_ Net-_C46-Pad2_ Net-_U5B--_ POT_B r=100k pos={CABRESONATE}
-XRV13 VREF Net-_R60-Pad2_ Net-_R60-Pad2_ POT_A r=500k pos={CABSIZE}
+C43 GND Net-_U5A-+_ 470p
+R55 Net-_U5A-+_ Net-_C42-Pad2_ 10k
+C44 Net-_C44-Pad1_ Net-_U5B--_ 8.2n
+R56 Net-_C44-Pad1_ Net-_R56-Pad2_ 4.7k
+XRV11 Net-_R56-Pad2_ Net-_R56-Pad2_ Net-_U5A--_ POT_B r=100k pos={CABHIGHRES}
+R51 VREF Net-_C39-Pad1_ 1Meg
+C39 Net-_C39-Pad1_ SED 1u
+R50 SED GND 1Meg
+R54 Net-_C42-Pad2_ Net-_R54-Pad2_ 22k
+XRV10 Net-_C41-Pad2_ Net-_R54-Pad2_ Net-_U7B--_ POT_A r=10k pos={CABMIDRES}
+C41 Net-_C40-Pad2_ Net-_C41-Pad2_ 100n
+R53 GND Net-_C40-Pad2_ 1k
+C40 Net-_U7B--_ Net-_C40-Pad2_ 100n
+C49 Net-_C49-Pad1_ Net-_C49-Pad2_ 5.6n
 C48 Net-_C47-Pad2_ Net-_U5C-+_ 47n
 C47 Net-_C47-Pad1_ Net-_C47-Pad2_ 47n
-R58 Net-_C47-Pad1_ Net-_C46-Pad2_ 1k
-R50 SED GND 1Meg
-R52 Net-_C39-Pad2_ Net-_U7B-+_ 10k
-R51 VREF Net-_C39-Pad2_ 1Meg
-C39 SED Net-_C39-Pad2_ 470n
-C49 Net-_C49-Pad1_ Net-_C49-Pad2_ 5.6n
+R57 Net-_U5B-+_ Net-_C44-Pad1_ 10k
+C45 GND Net-_U5B-+_ 1n
 R61 GND Net-_C49-Pad2_ 15k
+R59 Net-_U5C--_ Net-_C47-Pad2_ 4.7k
+R60 Net-_U5C-+_ Net-_R60-Pad2_ 100k
 XRV14 Net-_C50-Pad2_ Net-_U5D--_ Net-_C49-Pad1_ POT_B r=100k pos={CABPUNCH}
 C50 Net-_C49-Pad2_ Net-_C50-Pad2_ 18n
+XRV12 Net-_C46-Pad2_ Net-_C46-Pad2_ Net-_U5B--_ POT_B r=100k pos={CABRESONATE}
+R58 Net-_C47-Pad1_ Net-_C46-Pad2_ 1k
+XRV13 VREF Net-_R60-Pad2_ Net-_R60-Pad2_ POT_A r=500k pos={CABSIZE}
+C46 Net-_U5B--_ Net-_C46-Pad2_ 10n
 XRV15 CAB Net-_C50-Pad2_ Net-_C50-Pad2_ POT_A r=100k pos={CABVOL}
 C52 Net-_C50-Pad2_ CAB 3.3n
 R62 Net-_C51-Pad2_ Net-_C50-Pad2_ 10k
 C51 GND Net-_C51-Pad2_ 470n
-C69 GND VCC 100n
-R57 Net-_U5B-+_ Net-_C44-Pad1_ 10k
-XRV11 Net-_R56-Pad2_ Net-_R56-Pad2_ Net-_U5A--_ POT_B r=100k pos={CABHIGHRES}
-C44 Net-_C44-Pad1_ Net-_U5B--_ 8.2n
-R56 Net-_C44-Pad1_ Net-_R56-Pad2_ 4.7k
-R53 GND Net-_C40-Pad2_ 1k
-C42 Net-_U5A--_ Net-_C42-Pad2_ 4.7n
-C43 GND Net-_U5A-+_ 470p
-XRV10 Net-_C41-Pad2_ Net-_R54-Pad2_ Net-_U7B--_ POT_A r=10k pos={CABMIDRES}
-C41 Net-_C40-Pad2_ Net-_C41-Pad2_ 100n
-C40 Net-_U7B--_ Net-_C40-Pad2_ 100n
-R54 Net-_C42-Pad2_ Net-_R54-Pad2_ 22k
-R55 Net-_U5A-+_ Net-_C42-Pad2_ 10k
 .end
