@@ -258,6 +258,126 @@
 				)
 			)
 		)
+		(symbol "Connector:Conn_01x01_Socket"
+			(pin_names
+				(offset 1.016) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x01_Socket"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x01, script generated"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x01_Socket_1_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0.508)
+					(mid -0.5058 0)
+					(end 0 -0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 		(symbol "Device:C"
 			(pin_numbers hide)
 			(pin_names
@@ -1490,6 +1610,12 @@
 		)
 	)
 	(junction
+		(at 88.9 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "17cdd562-95d5-4aa2-8d72-8381284c6cc2")
+	)
+	(junction
 		(at 135.89 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1506,6 +1632,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2b34bbc0-686d-49db-83fa-b6b78583c38c")
+	)
+	(junction
+		(at 77.47 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "30b59f23-07b2-4031-8b2a-ef418241a10a")
 	)
 	(junction
 		(at 180.34 82.55)
@@ -1574,10 +1706,22 @@
 		(uuid "982fec95-688b-4b09-a8ee-5d131ecb5d30")
 	)
 	(junction
+		(at 219.71 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a5e5d5f2-fac3-4381-813d-a4d3775ae93f")
+	)
+	(junction
 		(at 135.89 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bc5adbf3-27a6-4b17-a7de-7671487bdaef")
+	)
+	(junction
+		(at 91.44 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bd2e1987-1597-490d-80af-e56fa25a58f5")
 	)
 	(junction
 		(at 135.89 109.22)
@@ -1799,6 +1943,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 106.68) (xy 77.47 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "591b09f4-8cd5-492f-a856-4af0b82d1c36")
+	)
+	(wire
+		(pts
 			(xy 156.21 101.6) (xy 165.1 101.6)
 		)
 		(stroke
@@ -1869,6 +2023,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 106.68) (xy 77.47 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71ff2495-3937-4609-a328-8aeec3300b5b")
+	)
+	(wire
+		(pts
 			(xy 132.08 78.74) (xy 135.89 78.74)
 		)
 		(stroke
@@ -1876,6 +2040,16 @@
 			(type default)
 		)
 		(uuid "7204d39b-cf50-43e6-babe-c2af438f216d")
+	)
+	(wire
+		(pts
+			(xy 77.47 118.11) (xy 77.47 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76063c76-8797-4bf5-8fd6-f0a16584bfa0")
 	)
 	(wire
 		(pts
@@ -1959,6 +2133,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 106.68) (xy 88.9 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93e9d929-2ee3-4397-84cd-aecd7743e26f")
+	)
+	(wire
+		(pts
 			(xy 186.69 76.2) (xy 186.69 82.55)
 		)
 		(stroke
@@ -2016,6 +2200,16 @@
 			(type default)
 		)
 		(uuid "9ec4dbc1-8e4c-42e0-9f78-766df990c1ee")
+	)
+	(wire
+		(pts
+			(xy 88.9 121.92) (xy 77.47 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a03515f9-6a83-45b4-a2f7-3f5c497f6faf")
 	)
 	(wire
 		(pts
@@ -2199,7 +2393,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 76.2) (xy 93.98 76.2)
+			(xy 88.9 76.2) (xy 91.44 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2266,6 +2460,16 @@
 			(type default)
 		)
 		(uuid "e0ebadce-e84c-42ee-a9af-df2ae406c3da")
+	)
+	(wire
+		(pts
+			(xy 91.44 76.2) (xy 93.98 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0fda8a3-3642-4a9a-872a-bd42e180a582")
 	)
 	(wire
 		(pts
@@ -2369,13 +2573,23 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 115.57) (xy 217.17 115.57)
+			(xy 214.63 115.57) (xy 219.71 115.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "fae32673-68c3-45c3-b18b-0a6515dc7ebf")
+	)
+	(wire
+		(pts
+			(xy 219.71 115.57) (xy 222.25 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb0b3a35-419f-4906-8d40-b9908fc66b2d")
 	)
 	(wire
 		(pts
@@ -2419,7 +2633,7 @@
 		)
 		(uuid 8083624f-7178-4b64-aa60-961c235108cd)
 	)
-	(text_box ".param CLNGAIN = 0.65\n.param CLNSHAPE = .5\n.param CLNVOL = 0.67"
+	(text_box ".param CLNGAIN = 0.0\n.param CLNSHAPE = .5\n.param CLNVOL = 0.9"
 		(exclude_from_sim no)
 		(at 63.5 132.08 0)
 		(size 30.48 7.62)
@@ -2462,7 +2676,7 @@
 	)
 	(global_label "VCC"
 		(shape input)
-		(at 88.9 106.68 180)
+		(at 76.2 106.68 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2472,7 +2686,7 @@
 		)
 		(uuid "751e201d-f779-435c-9973-ccf50930417e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 82.2862 106.68 0)
+			(at 69.5862 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2528,7 +2742,7 @@
 	)
 	(global_label "CHN1"
 		(shape output)
-		(at 217.17 115.57 0)
+		(at 222.25 115.57 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2538,7 +2752,7 @@
 		)
 		(uuid "cb8aed25-f61f-494c-8e38-8c1137f525f4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 225.2957 115.57 0)
+			(at 230.3757 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2576,7 +2790,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_SIP:SIP-8_19x3mm_P2.54mm"
 			(at 91.44 114.3 0)
 			(effects
 				(font
@@ -2814,7 +3028,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_SIP:SIP-8_19x3mm_P2.54mm"
 			(at 200.66 78.74 0)
 			(effects
 				(font
@@ -3003,7 +3217,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 180.34 74.422 90)
 			(effects
 				(font
@@ -3072,7 +3286,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_CircularHoles"
+		(property "Footprint" "Pedal:Potentiometer_RK097_3-Pin"
 			(at 129.54 121.92 0)
 			(effects
 				(font
@@ -3164,8 +3378,8 @@
 	)
 	(symbol
 		(lib_id "Device:R_Potentiometer_Dual_Separate")
-		(at 168.91 101.6 0)
-		(mirror y)
+		(at 173.99 82.55 0)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3174,7 +3388,7 @@
 		(fields_autoplaced yes)
 		(uuid "2beaa85a-d4b2-44b2-bf28-41661ab1c6a2")
 		(property "Reference" "RV2"
-			(at 171.45 100.3299 0)
+			(at 171.45 81.2799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3183,7 +3397,7 @@
 			)
 		)
 		(property "Value" "B1M"
-			(at 171.45 102.8699 0)
+			(at 171.45 83.8199 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3191,8 +3405,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_CircularHoles"
-			(at 168.91 101.6 0)
+		(property "Footprint" "Pedal:Potentiometer_RK097_6-Pin"
+			(at 173.99 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3201,7 +3415,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 168.91 101.6 0)
+			(at 173.99 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3210,7 +3424,7 @@
 			)
 		)
 		(property "Description" "Dual potentiometer, separate units"
-			(at 168.91 101.6 0)
+			(at 173.99 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3219,7 +3433,7 @@
 			)
 		)
 		(property "Sim.Library" "lib/Pot.lib"
-			(at 168.91 101.6 0)
+			(at 173.99 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3228,7 +3442,7 @@
 			)
 		)
 		(property "Sim.Name" "DUAL_POT_B"
-			(at 168.91 101.6 0)
+			(at 173.99 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3237,7 +3451,7 @@
 			)
 		)
 		(property "Sim.Device" "SUBCKT"
-			(at 168.91 101.6 0)
+			(at 173.99 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3246,7 +3460,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6"
-			(at 168.91 101.6 0)
+			(at 173.99 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3255,7 +3469,7 @@
 			)
 		)
 		(property "Sim.Params" "r=1M pos={CLNSHAPE}"
-			(at 168.91 101.6 0)
+			(at 173.99 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3319,7 +3533,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_CircularHoles"
+		(property "Footprint" "Pedal:Potentiometer_RK097_3-Pin"
 			(at 210.82 115.57 0)
 			(effects
 				(font
@@ -3435,7 +3649,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp"
 			(at 129.54 109.22 0)
 			(effects
 				(font
@@ -3608,7 +3822,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 157.988 107.95 90)
 			(effects
 				(font
@@ -3679,7 +3893,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 182.118 88.9 90)
 			(effects
 				(font
@@ -3748,7 +3962,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 134.62 89.8652 0)
 			(effects
 				(font
@@ -3809,7 +4023,7 @@
 				)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "220n"
 			(at 97.79 71.12 90)
 			(effects
 				(font
@@ -3817,7 +4031,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Radial_D6.3mm_H11.0mm_P2.50mm"
 			(at 101.6 77.1652 0)
 			(effects
 				(font
@@ -3885,7 +4099,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket_LongPads"
+		(property "Footprint" "Package_SIP:SIP-8_19x3mm_P2.54mm"
 			(at 124.46 78.74 0)
 			(effects
 				(font
@@ -4009,7 +4223,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 105.918 82.55 90)
 			(effects
 				(font
@@ -4078,7 +4292,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 149.86 90.678 90)
 			(effects
 				(font
@@ -4148,7 +4362,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 105.1052 109.22 0)
 			(effects
 				(font
@@ -4218,7 +4432,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 118.618 115.57 90)
 			(effects
 				(font
@@ -4261,6 +4475,72 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x01_Socket")
+		(at 219.71 120.65 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8eb3059c-14f7-41bf-bfee-2185043d6011")
+		(property "Reference" "JO1"
+			(at 218.44 121.2851 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Filter"
+			(at 219.71 126.492 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x01_D1.25mm_OD2.3mm"
+			(at 219.71 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 219.71 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 219.71 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "460b24a6-a14b-4bef-b359-aa51c0d31630")
+		)
+		(instances
+			(project "zero"
+				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e/5e2f6d4c-98a2-4d7b-883a-0a3bc7ae5d1d"
+					(reference "JO1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 204.47 88.9 270)
 		(unit 1)
@@ -4286,7 +4566,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 204.47 87.122 90)
 			(effects
 				(font
@@ -4355,7 +4635,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 166.37 89.8652 0)
 			(effects
 				(font
@@ -4424,7 +4704,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 153.67 77.1652 0)
 			(effects
 				(font
@@ -4494,7 +4774,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 194.818 105.41 90)
 			(effects
 				(font
@@ -4537,6 +4817,72 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x01_Socket")
+		(at 91.44 81.28 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bc09c5bd-9523-41d7-853f-4046289d4c5f")
+		(property "Reference" "JI1"
+			(at 90.17 81.9151 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Filter"
+			(at 91.44 87.122 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x01_D1.25mm_OD2.3mm"
+			(at 91.44 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 91.44 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 91.44 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "da11854a-217f-417a-8bb3-f8da00c0d8ef")
+		)
+		(instances
+			(project "zero"
+				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e/5e2f6d4c-98a2-4d7b-883a-0a3bc7ae5d1d"
+					(reference "JI1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 156.21 95.25 180)
 		(unit 1)
@@ -4564,7 +4910,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 155.2448 91.44 0)
 			(effects
 				(font
@@ -4634,7 +4980,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 211.7852 109.22 0)
 			(effects
 				(font
@@ -4677,18 +5023,17 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Potentiometer_Dual_Separate")
-		(at 173.99 82.55 0)
-		(mirror x)
-		(unit 2)
+		(lib_id "Device:C")
+		(at 77.47 114.3 0)
+		(mirror y)
+		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "df1e62d7-9037-4998-a35b-d96bf8492195")
-		(property "Reference" "RV2"
-			(at 171.45 81.2799 0)
+		(uuid "dcc132b6-c0b1-4787-b725-3cd22ac8c487")
+		(property "Reference" "CE2"
+			(at 81.28 113.0299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4696,8 +5041,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "B1M"
-			(at 171.45 83.8199 0)
+		(property "Value" "100n"
+			(at 81.28 115.5699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4705,8 +5050,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_CircularHoles"
-			(at 173.99 82.55 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 76.5048 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4715,7 +5060,78 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 173.99 82.55 0)
+			(at 77.47 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 77.47 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b28796ab-320c-43ae-be2f-14e69f50ba78")
+		)
+		(pin "2"
+			(uuid "a22d9d0c-bc99-44e1-a857-0cd8fc0ddded")
+		)
+		(instances
+			(project "zero"
+				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e/5e2f6d4c-98a2-4d7b-883a-0a3bc7ae5d1d"
+					(reference "CE2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Potentiometer_Dual_Separate")
+		(at 168.91 101.6 0)
+		(mirror y)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "df1e62d7-9037-4998-a35b-d96bf8492195")
+		(property "Reference" "RV2"
+			(at 171.45 100.3299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "B1M"
+			(at 171.45 102.8699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Pedal:Potentiometer_RK097_6-Pin"
+			(at 168.91 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 168.91 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4724,7 +5140,7 @@
 			)
 		)
 		(property "Description" "Dual potentiometer, separate units"
-			(at 173.99 82.55 0)
+			(at 168.91 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4733,7 +5149,7 @@
 			)
 		)
 		(property "Sim.Library" "lib/Pot.lib"
-			(at 173.99 82.55 0)
+			(at 168.91 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4742,7 +5158,7 @@
 			)
 		)
 		(property "Sim.Name" "DUAL_POT_B"
-			(at 173.99 82.55 0)
+			(at 168.91 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4751,7 +5167,7 @@
 			)
 		)
 		(property "Sim.Device" "SUBCKT"
-			(at 173.99 82.55 0)
+			(at 168.91 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4760,7 +5176,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6"
-			(at 173.99 82.55 0)
+			(at 168.91 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4769,7 +5185,7 @@
 			)
 		)
 		(property "Sim.Params" "r=1M pos={CLNSHAPE}"
-			(at 173.99 82.55 0)
+			(at 168.91 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4897,7 +5313,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp"
 			(at 123.19 99.06 0)
 			(effects
 				(font
@@ -5003,7 +5419,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 105.918 115.57 90)
 			(effects
 				(font
@@ -5072,7 +5488,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 195.58 98.0948 0)
 			(effects
 				(font

@@ -511,6 +511,126 @@
 				)
 			)
 		)
+		(symbol "Connector:Conn_01x01_Socket"
+			(pin_names
+				(offset 1.016) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x01_Socket"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x01, script generated"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x01_Socket_1_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0.508)
+					(mid -0.5058 0)
+					(end 0 -0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 		(symbol "Device:C"
 			(pin_numbers hide)
 			(pin_names
@@ -1079,126 +1199,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-		)
-		(symbol "Pedal:+9V"
-			(power)
-			(pin_numbers hide)
-			(pin_names
-				(offset 0) hide)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "+9V"
-				(at 0 3.556 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+9V\""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "+9V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+9V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2072,22 +2072,16 @@
 		(uuid "4364fdb7-688a-4279-8a9b-bd07741a7b8f")
 	)
 	(junction
-		(at 132.08 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "465b293b-8720-4b3f-8a12-1203354aeff5")
-	)
-	(junction
 		(at 208.28 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4ad45d56-466c-4faf-bf64-54279c1558d1")
 	)
 	(junction
-		(at 132.08 83.82)
+		(at 147.32 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5502a234-2b91-464f-b63a-0ee90eb3cca3")
+		(uuid "5e521268-747a-440e-847c-2a5583fbbc92")
 	)
 	(junction
 		(at 77.47 69.85)
@@ -2126,6 +2120,12 @@
 		(uuid "7bc1473b-b679-4fa7-a518-eaaa77822058")
 	)
 	(junction
+		(at 168.91 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7cfe09a7-f597-45fb-841d-6ef521a05523")
+	)
+	(junction
 		(at 264.16 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2136,6 +2136,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "82c26a15-1693-4ecc-901b-cb8c76cafafb")
+	)
+	(junction
+		(at 168.91 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "85d0479c-b60d-465f-af2b-23dd8d16a539")
 	)
 	(junction
 		(at 35.56 77.47)
@@ -2166,6 +2172,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9a0cfe96-0fd7-4895-8080-0bd3c4ce7d55")
+	)
+	(junction
+		(at 129.54 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a848edd0-8bf0-408b-ab61-d1dd271d9397")
 	)
 	(junction
 		(at 264.16 67.31)
@@ -2264,14 +2276,16 @@
 		(uuid "ec2c883c-16ee-49bb-a18c-483afc5e9e60")
 	)
 	(junction
+		(at 147.32 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ed30c777-7fa6-464d-8fc0-1ffb0f07507f")
+	)
+	(junction
 		(at 80.01 170.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "feb07180-d1cf-4041-9b7e-21a22a2483cd")
-	)
-	(no_connect
-		(at 81.28 332.74)
-		(uuid "95dd0516-93e8-4c0c-9589-2fc643976460")
 	)
 	(wire
 		(pts
@@ -2362,6 +2376,16 @@
 			(type default)
 		)
 		(uuid "0fe3daa8-89bc-4d7b-91ca-48a206b306a4")
+	)
+	(wire
+		(pts
+			(xy 129.54 49.53) (xy 129.54 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fe4014d-b00a-465c-8ae6-e7895e8099c6")
 	)
 	(wire
 		(pts
@@ -2475,13 +2499,23 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 83.82) (xy 147.32 83.82)
+			(xy 168.91 46.99) (xy 171.45 46.99)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1a4b77e4-e28a-4501-af46-920113736e03")
+		(uuid "1ac0a6e5-6d39-4b71-a92d-e6a7125f9e9c")
+	)
+	(wire
+		(pts
+			(xy 129.54 49.53) (xy 132.08 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1aded582-7bad-43f7-b823-0814655bcc9d")
 	)
 	(wire
 		(pts
@@ -2492,16 +2526,6 @@
 			(type default)
 		)
 		(uuid "1ba85485-bb25-4925-8b42-d1c4a0907fce")
-	)
-	(wire
-		(pts
-			(xy 147.32 49.53) (xy 147.32 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1f9bf4de-c9c2-45d2-8767-44f2b3914d0e")
 	)
 	(wire
 		(pts
@@ -2525,23 +2549,13 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 49.53) (xy 132.08 49.53)
+			(xy 128.27 49.53) (xy 129.54 49.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "2513bda7-1dc9-492d-9aa5-d0f934ff6292")
-	)
-	(wire
-		(pts
-			(xy 129.54 104.14) (xy 132.08 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "262cf39a-602b-43b4-ae41-5b41bb11dd8b")
 	)
 	(wire
 		(pts
@@ -2555,7 +2569,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 104.14) (xy 181.61 96.52)
+			(xy 181.61 101.6) (xy 181.61 96.52)
 		)
 		(stroke
 			(width 0)
@@ -2595,17 +2609,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 93.98) (xy 147.32 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "307bd052-9f5d-4da9-a4d3-920da4dae76a")
-	)
-	(wire
-		(pts
-			(xy 147.32 104.14) (xy 147.32 96.52)
+			(xy 147.32 101.6) (xy 147.32 96.52)
 		)
 		(stroke
 			(width 0)
@@ -2655,13 +2659,13 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 96.52) (xy 134.62 96.52)
+			(xy 147.32 46.99) (xy 147.32 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3826089d-ebe8-42af-ac8e-8defbaa377e4")
+		(uuid "392e99ae-9d7b-49a6-a319-5797ff018e36")
 	)
 	(wire
 		(pts
@@ -2765,16 +2769,6 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 49.53) (xy 121.92 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "447ff258-9f16-46f0-ae84-a65adec1d209")
-	)
-	(wire
-		(pts
 			(xy 201.93 114.3) (xy 199.39 114.3)
 		)
 		(stroke
@@ -2845,7 +2839,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 49.53) (xy 181.61 41.91)
+			(xy 181.61 46.99) (xy 181.61 41.91)
 		)
 		(stroke
 			(width 0)
@@ -2975,7 +2969,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 104.14) (xy 181.61 104.14)
+			(xy 179.07 101.6) (xy 181.61 101.6)
 		)
 		(stroke
 			(width 0)
@@ -3005,7 +2999,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 49.53) (xy 181.61 49.53)
+			(xy 179.07 46.99) (xy 181.61 46.99)
 		)
 		(stroke
 			(width 0)
@@ -3065,7 +3059,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 104.14) (xy 149.86 104.14)
+			(xy 147.32 101.6) (xy 149.86 101.6)
 		)
 		(stroke
 			(width 0)
@@ -3245,16 +3239,6 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 83.82) (xy 132.08 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8764857b-d12b-4d7c-b450-5caf58069f35")
-	)
-	(wire
-		(pts
 			(xy 231.14 149.86) (xy 236.22 149.86)
 		)
 		(stroke
@@ -3285,7 +3269,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 49.53) (xy 149.86 49.53)
+			(xy 147.32 46.99) (xy 149.86 46.99)
 		)
 		(stroke
 			(width 0)
@@ -3322,16 +3306,6 @@
 			(type default)
 		)
 		(uuid "8c88fb46-8deb-4463-99da-6964cf72a112")
-	)
-	(wire
-		(pts
-			(xy 132.08 93.98) (xy 132.08 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ca8de9b-afdd-4497-a283-46c1466657f3")
 	)
 	(wire
 		(pts
@@ -3375,6 +3349,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 93.98) (xy 147.32 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "904ae415-9ff9-4cec-b71e-8fe2affb3ee3")
+	)
+	(wire
+		(pts
 			(xy 35.56 105.41) (xy 38.1 105.41)
 		)
 		(stroke
@@ -3392,6 +3376,16 @@
 			(type default)
 		)
 		(uuid "9209f910-209a-40a9-9ba9-796b402ed89f")
+	)
+	(wire
+		(pts
+			(xy 104.14 166.37) (xy 104.14 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9462c9a8-dfa6-4782-aecc-13e0517bc1c8")
 	)
 	(wire
 		(pts
@@ -3445,6 +3439,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 170.18) (xy 92.71 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a059686d-2042-4870-b2e3-97221d8af8ff")
+	)
+	(wire
+		(pts
 			(xy 54.61 69.85) (xy 57.15 69.85)
 		)
 		(stroke
@@ -3495,23 +3499,13 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 49.53) (xy 171.45 49.53)
+			(xy 166.37 46.99) (xy 168.91 46.99)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "abcaba8c-f24b-47d5-a93a-302e7d516d02")
-	)
-	(wire
-		(pts
-			(xy 129.54 83.82) (xy 132.08 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac2ffbaa-ba77-4dfe-95f0-3779af71180d")
 	)
 	(wire
 		(pts
@@ -3605,13 +3599,23 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 104.14) (xy 132.08 96.52)
+			(xy 119.38 49.53) (xy 120.65 49.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "be5e2009-80cf-40ae-8dc0-c0d66666848c")
+		(uuid "bdfe9502-2f80-4f48-96e7-8e86d6cd9cf8")
+	)
+	(wire
+		(pts
+			(xy 104.14 154.94) (xy 104.14 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf28fc66-4bca-4414-8293-484a05a618e2")
 	)
 	(wire
 		(pts
@@ -3685,16 +3689,6 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 104.14) (xy 121.92 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cca951ba-27d9-4c09-9313-353fcfa9b2c6")
-	)
-	(wire
-		(pts
 			(xy 217.17 67.31) (xy 217.17 69.85)
 		)
 		(stroke
@@ -3732,6 +3726,16 @@
 			(type default)
 		)
 		(uuid "d7477e0d-e0ee-4ac1-bc8f-6650e83d2879")
+	)
+	(wire
+		(pts
+			(xy 129.54 96.52) (xy 134.62 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d75b5822-2980-463d-a0fb-486fe1145c78")
 	)
 	(wire
 		(pts
@@ -3885,7 +3889,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 104.14) (xy 171.45 104.14)
+			(xy 166.37 101.6) (xy 168.91 101.6)
 		)
 		(stroke
 			(width 0)
@@ -3955,6 +3959,16 @@
 	)
 	(wire
 		(pts
+			(xy 168.91 101.6) (xy 171.45 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0db82dc-9314-4cc5-b617-169d31eba85d")
+	)
+	(wire
+		(pts
 			(xy 35.56 35.56) (xy 35.56 33.02)
 		)
 		(stroke
@@ -3965,13 +3979,23 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 114.3) (xy 201.93 115.57)
+			(xy 201.93 114.3) (xy 201.93 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f4213c75-483b-408c-aecf-15d180031cc1")
+	)
+	(wire
+		(pts
+			(xy 92.71 154.94) (xy 104.14 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5648a7f-6d75-4e81-b72f-4f7cc44539d2")
 	)
 	(wire
 		(pts
@@ -4111,39 +4135,9 @@
 		)
 		(uuid b46e2638-7062-4c9c-8c20-9289e7fec607)
 	)
-	(label "VCC"
-		(at 247.65 149.86 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "662f5b1a-6c33-408a-96a6-d89ce4c0d1d9")
-	)
-	(label "GND"
-		(at 182.88 149.86 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ca731440-b7de-4981-9fef-97b48646c3e9")
-	)
-	(label "VCC"
-		(at 215.9 149.86 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f5c896ba-ba5d-486f-9dd0-e0c106173829")
-	)
-	(global_label "CHN2"
+	(global_label "IN"
 		(shape input)
-		(at 168.91 104.14 180)
+		(at 134.62 162.56 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4151,9 +4145,9 @@
 			)
 			(justify right)
 		)
-		(uuid "187df9ba-7577-4d08-984c-e9ab008345d2")
+		(uuid "0c7ef13f-c490-4816-acbf-0b2bc2812a7a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 160.7843 104.14 0)
+			(at 129.6995 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4229,50 +4223,6 @@
 			)
 		)
 	)
-	(global_label "BUF"
-		(shape input)
-		(at 119.38 104.14 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "445375e4-50c5-4c0c-872b-641dfe9425db")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.7057 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "BUF"
-		(shape input)
-		(at 119.38 49.53 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "453a437b-ea1d-4aa7-b367-d341ffb721db")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.7057 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "SW3"
 		(shape output)
 		(at 267.97 149.86 0)
@@ -4291,6 +4241,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "VREF"
+		(shape input)
+		(at 147.32 83.82 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "53e57c5a-88c4-4a9b-91e1-bbc439cc9c49")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7386 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -4374,28 +4346,6 @@
 		(uuid "7f380388-32e5-48ca-b9b5-690c00ed8fa9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 200.6986 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "VREF"
-		(shape input)
-		(at 129.54 83.82 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "84fe8d41-8f9c-49c7-8b90-6de3e32fd8dc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 121.9586 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4515,28 +4465,6 @@
 			)
 		)
 	)
-	(global_label "CH2"
-		(shape output)
-		(at 149.86 104.14 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a1bdd9d4-5f89-4a4d-a5b6-173b4ec114f0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 156.6552 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "VREF"
 		(shape input)
 		(at 35.56 110.49 180)
@@ -4581,28 +4509,6 @@
 			)
 		)
 	)
-	(global_label "CHN1"
-		(shape input)
-		(at 168.91 49.53 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a780c5fc-4cf8-4b3d-ab5f-88aedace0083")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 160.7843 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "BUF"
 		(shape output)
 		(at 86.36 35.56 0)
@@ -4616,28 +4522,6 @@
 		(uuid "aefa370a-8c4c-488d-a504-874e5be7161b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 93.0343 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "IN"
-		(shape output)
-		(at 121.92 151.13 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b08a8a11-0626-45b0-957b-d78c45b4c059")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 121.92 146.2095 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4665,28 +4549,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CH1"
-		(shape output)
-		(at 149.86 49.53 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b7fc79ee-52f6-4665-a5d0-2cb795c952cf")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 156.6552 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 				(hide yes)
 			)
 		)
@@ -4735,7 +4597,7 @@
 			)
 		)
 	)
-	(global_label "CAB"
+	(global_label "CABX"
 		(shape input)
 		(at 35.56 67.31 180)
 		(fields_autoplaced yes)
@@ -4747,7 +4609,7 @@
 		)
 		(uuid "e17ef774-8934-40c6-a8a3-be45ad1a57c8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 28.9462 67.31 0)
+			(at 27.7367 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4802,6 +4664,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+9V")
+		(at 156.21 147.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "003c3f2a-b3f1-4f6e-aef8-ae902107aad4")
+		(property "Reference" "#PWR37"
+			(at 156.21 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+9V"
+			(at 156.21 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 156.21 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+9V\""
+			(at 156.21 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e452444d-4134-48d3-aafb-371896df5900")
+		)
+		(instances
+			(project "zero"
+				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
+					(reference "#PWR37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 195.58 59.69 90)
 		(mirror x)
@@ -4828,7 +4756,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 199.39 60.6552 0)
 			(effects
 				(font
@@ -4897,7 +4825,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:C_Radial_D6.3mm_H11.0mm_P2.50mm"
 			(at 210.82 53.6448 0)
 			(effects
 				(font
@@ -4941,7 +4869,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 201.93 115.57 0)
+		(at 201.93 116.84 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4951,7 +4879,7 @@
 		(fields_autoplaced yes)
 		(uuid "02444d17-6d8f-4c40-af39-a31a4d19c3dd")
 		(property "Reference" "#PWR029"
-			(at 201.93 121.92 0)
+			(at 201.93 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4960,7 +4888,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 201.93 120.65 0)
+			(at 201.93 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4968,7 +4896,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 201.93 115.57 0)
+			(at 201.93 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4977,7 +4905,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 115.57 0)
+			(at 201.93 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4986,7 +4914,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 201.93 115.57 0)
+			(at 201.93 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5001,76 +4929,6 @@
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
 					(reference "#PWR029")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 132.08 90.17 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "047671c3-c71b-40db-98dc-9751a7a5c6a8")
-		(property "Reference" "R77"
-			(at 129.54 88.8999 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 129.54 91.4399 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 133.858 90.17 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 132.08 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 132.08 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "2e97a2f1-c90e-44f7-b938-e445e070fde3")
-		)
-		(pin "2"
-			(uuid "753ceee4-cc36-4f68-85c6-c11b3b8c3fee")
-		)
-		(instances
-			(project "zero"
-				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
-					(reference "R77")
 					(unit 1)
 				)
 			)
@@ -5168,7 +5026,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
 			(at 191.135 93.98 0)
 			(effects
 				(font
@@ -5271,7 +5129,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "07174f22-7861-4534-959a-768ce96c1bf1")
-		(property "Reference" "C56"
+		(property "Reference" "C101"
 			(at 58.42 168.0209 0)
 			(effects
 				(font
@@ -5289,7 +5147,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P2.50mm"
 			(at 55.5752 173.99 0)
 			(effects
 				(font
@@ -5325,114 +5183,7 @@
 		(instances
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
-					(reference "C56")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Simulation_SPICE:VSIN")
-		(at 121.92 156.21 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "17f6965d-fc8b-4203-8f78-be54809c9c13")
-		(property "Reference" "V2"
-			(at 125.73 153.5401 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "VSIN"
-			(at 125.73 156.0801 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 121.92 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
-			(at 121.92 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Voltage source, sinusoidal"
-			(at 121.92 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" "1=vout 2=vref"
-			(at 121.92 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" "SUBCKT"
-			(at 121.92 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Sim.Library" "lib/afs.cir"
-			(at 121.92 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Name" "FSIG"
-			(at 121.92 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "19a194ed-080e-4ca2-96d7-16b43150d7d7")
-		)
-		(pin "1"
-			(uuid "b224ec27-4d50-4af0-bb88-77455d24fa94")
-		)
-		(instances
-			(project ""
-				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
-					(reference "V2")
+					(reference "C101")
 					(unit 1)
 				)
 			)
@@ -5465,7 +5216,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 251.46 100.0252 0)
 			(effects
 				(font
@@ -5657,7 +5408,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
 			(at 243.205 78.74 0)
 			(effects
 				(font
@@ -5779,7 +5530,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 149.098 35.56 90)
 			(effects
 				(font
@@ -5915,7 +5666,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 79.248 114.3 90)
 			(effects
 				(font
@@ -5952,75 +5703,6 @@
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
 					(reference "R70")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 175.26 49.53 270)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "25eefe37-bfe7-4f60-9ca4-f49f96459c41")
-		(property "Reference" "C59"
-			(at 175.26 41.91 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1u"
-			(at 175.26 44.45 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 171.45 48.5648 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 175.26 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 175.26 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "95aed377-0f68-4837-8cf6-4e464884c718")
-		)
-		(pin "1"
-			(uuid "e74d2839-3ffe-49cb-8b16-1d03cb38396a")
-		)
-		(instances
-			(project "zero"
-				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
-					(reference "C59")
 					(unit 1)
 				)
 			)
@@ -6094,6 +5776,141 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x01_Socket")
+		(at 147.32 52.07 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2a7e9530-6563-4a28-a67f-2fdb4fbc4674")
+		(property "Reference" "CH1"
+			(at 146.05 52.7051 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Filter"
+			(at 147.32 57.912 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x01_D1.25mm_OD2.3mm"
+			(at 147.32 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 147.32 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 147.32 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "33d0bc2b-2d40-4f2b-b8e1-fd3049785e47")
+		)
+		(instances
+			(project "zero"
+				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
+					(reference "CH1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 175.26 101.6 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2b251c30-99c8-4501-8c63-d2ceee2efdfb")
+		(property "Reference" "C59"
+			(at 176.149 93.98 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1u"
+			(at 176.149 96.52 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
+			(at 171.45 100.6348 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 175.26 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 175.26 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "df2941c4-c6dc-40a5-9ab9-94cc9a1f8e1d")
+		)
+		(pin "2"
+			(uuid "bd4124c4-8f71-47fc-9f44-4cfb49032870")
+		)
+		(instances
+			(project "zero"
+				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
+					(reference "C59")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 48.26 39.37 0)
 		(unit 1)
@@ -6121,7 +5938,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 46.482 39.37 90)
 			(effects
 				(font
@@ -6190,7 +6007,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 61.9252 43.18 0)
 			(effects
 				(font
@@ -6328,7 +6145,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P5.00mm"
 			(at 263.1948 88.9 0)
 			(effects
 				(font
@@ -6398,7 +6215,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 56.388 114.3 90)
 			(effects
 				(font
@@ -6435,72 +6252,6 @@
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
 					(reference "R66")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 134.62 161.29 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3cd25886-1c1e-4729-a43d-d35d5421a4fc")
-		(property "Reference" "#PWR04"
-			(at 134.62 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 134.62 166.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 134.62 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 134.62 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "25367482-e311-407d-a0bd-61ba0d56d774")
-		)
-		(instances
-			(project "zero"
-				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
-					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -6574,6 +6325,72 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x01_Socket")
+		(at 168.91 106.68 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3f5ec855-82be-4a7d-a137-9175f7d52e62")
+		(property "Reference" "CL2"
+			(at 167.64 107.3151 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Filter"
+			(at 168.91 112.522 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x01_D1.25mm_OD2.3mm"
+			(at 168.91 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 168.91 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 168.91 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "47d15f14-cc3a-48db-8e1b-ef022ee982e4")
+		)
+		(instances
+			(project "zero"
+				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
+					(reference "CL2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 45.72 100.33 90)
 		(unit 1)
@@ -6599,7 +6416,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 45.72 102.108 90)
 			(effects
 				(font
@@ -6642,6 +6459,75 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 175.26 46.99 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4610a341-68a8-4267-9ee3-a49268efe0e0")
+		(property "Reference" "C58"
+			(at 176.149 39.37 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1u"
+			(at 176.149 41.91 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
+			(at 171.45 46.0248 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 175.26 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 175.26 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6ac144d9-c1cf-4f65-af55-b06d7c07536a")
+		)
+		(pin "2"
+			(uuid "2bd7dec4-bd61-41b1-9fb5-e5cfaa03264c")
+		)
+		(instances
+			(project "zero"
+				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
+					(reference "C58")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 41.91 170.18 180)
 		(unit 1)
@@ -6651,7 +6537,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "462d2724-dd3c-4f55-b9ba-4123603fc630")
-		(property "Reference" "R73"
+		(property "Reference" "R102"
 			(at 44.45 168.9099 0)
 			(effects
 				(font
@@ -6669,7 +6555,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 43.688 170.18 90)
 			(effects
 				(font
@@ -6705,7 +6591,7 @@
 		(instances
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
-					(reference "R73")
+					(reference "R102")
 					(unit 1)
 				)
 			)
@@ -6740,7 +6626,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 210.058 35.56 90)
 			(effects
 				(font
@@ -6998,7 +6884,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp"
 			(at 139.7 53.34 0)
 			(effects
 				(font
@@ -7169,7 +7055,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
 			(at 141.605 39.37 0)
 			(effects
 				(font
@@ -7290,7 +7176,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 79.248 76.2 90)
 			(effects
 				(font
@@ -7360,7 +7246,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 183.388 90.17 90)
 			(effects
 				(font
@@ -7404,16 +7290,16 @@
 	)
 	(symbol
 		(lib_id "Simulation_SPICE:VDC")
-		(at 109.22 156.21 0)
+		(at 156.21 152.4 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board no)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "644a4b9e-d510-4f2c-b9df-75d403f89ceb")
-		(property "Reference" "V1"
-			(at 113.03 154.8101 0)
+		(uuid "62713570-5c70-46ec-a68d-8bd2529fa501")
+		(property "Reference" "V2"
+			(at 160.02 151.0001 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7422,7 +7308,7 @@
 			)
 		)
 		(property "Value" "9"
-			(at 113.03 157.3501 0)
+			(at 160.02 153.5401 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7431,7 +7317,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 109.22 156.21 0)
+			(at 156.21 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7440,7 +7326,7 @@
 			)
 		)
 		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
-			(at 109.22 156.21 0)
+			(at 156.21 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7449,7 +7335,7 @@
 			)
 		)
 		(property "Description" "Voltage source, DC"
-			(at 109.22 156.21 0)
+			(at 156.21 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7458,7 +7344,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=+ 2=-"
-			(at 109.22 156.21 0)
+			(at 156.21 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7467,7 +7353,7 @@
 			)
 		)
 		(property "Sim.Type" "DC"
-			(at 109.22 156.21 0)
+			(at 156.21 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7476,7 +7362,7 @@
 			)
 		)
 		(property "Sim.Device" "V"
-			(at 109.22 156.21 0)
+			(at 156.21 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7486,15 +7372,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "de82af5f-4b39-46f2-aec3-b4a6d3e60c5d")
+			(uuid "f59becdc-2883-41b3-a60d-b7e3a4a8e751")
 		)
 		(pin "2"
-			(uuid "07dfd512-5347-4764-8564-14e2c2fb9fe8")
+			(uuid "0b562a59-5067-4643-b672-30cab0655ef2")
 		)
 		(instances
-			(project "zero"
+			(project ""
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
-					(reference "V1")
+					(reference "V2")
 					(unit 1)
 				)
 			)
@@ -7529,7 +7415,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 149.098 90.17 90)
 			(effects
 				(font
@@ -7572,6 +7458,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 134.62 172.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6d2a5e7a-f6fe-447b-ad42-62ce022ae191")
+		(property "Reference" "#PWR36"
+			(at 134.62 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 134.62 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 134.62 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 134.62 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b74f3b8e-5499-4450-bad4-a9de607de008")
+		)
+		(instances
+			(project "zero"
+				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
+					(reference "#PWR36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 217.17 73.66 0)
 		(mirror y)
@@ -7600,7 +7552,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 218.948 73.66 90)
 			(effects
 				(font
@@ -7643,75 +7595,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 125.73 49.53 270)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "748df3cb-6a78-4053-b98f-852f0a3886a7")
-		(property "Reference" "C57"
-			(at 125.73 41.91 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1u"
-			(at 125.73 44.45 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 121.92 48.5648 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 125.73 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 125.73 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "292c4926-4a21-4499-849c-69372f3f11a0")
-		)
-		(pin "1"
-			(uuid "5a612ddf-9779-4d4e-a6f0-38d17b0de95d")
-		)
-		(instances
-			(project "zero"
-				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
-					(reference "C57")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 29.21 157.48 180)
 		(unit 1)
@@ -7721,7 +7604,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7519705f-d5fb-4850-bc16-3465ce9e2208")
-		(property "Reference" "R71"
+		(property "Reference" "R100"
 			(at 31.75 156.2099 0)
 			(effects
 				(font
@@ -7739,7 +7622,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 30.988 157.48 90)
 			(effects
 				(font
@@ -7775,7 +7658,7 @@
 		(instances
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
-					(reference "R71")
+					(reference "R100")
 					(unit 1)
 				)
 			)
@@ -7809,7 +7692,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 33.782 39.37 90)
 			(effects
 				(font
@@ -8000,7 +7883,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 64.77 108.9152 0)
 			(effects
 				(font
@@ -8070,7 +7953,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 216.2048 80.01 0)
 			(effects
 				(font
@@ -8180,142 +8063,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 92.71 162.56 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "83aba42a-695d-468a-868a-3c8b871708ab")
-		(property "Reference" "C66"
-			(at 96.52 161.2899 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "220n"
-			(at 96.52 163.8299 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 91.7448 158.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 92.71 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 92.71 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "fa8acef6-8495-4a38-9d7c-a3001dc9b2df")
-		)
-		(pin "1"
-			(uuid "aed169ce-dcd6-4fd0-a158-2bbc627bc841")
-		)
-		(instances
-			(project "zero"
-				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
-					(reference "C66")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 109.22 161.29 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8577ded2-f001-4d8f-aae2-6452576c3d45")
-		(property "Reference" "#PWR039"
-			(at 109.22 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 109.22 166.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 109.22 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 109.22 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 109.22 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "31e1411b-7e23-43d6-89fc-29a0751a64d9")
-		)
-		(instances
-			(project "zero"
-				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
-					(reference "#PWR039")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Polarized")
 		(at 29.21 170.18 0)
 		(mirror y)
@@ -8326,7 +8073,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "86072bc1-4f06-47a5-a6f3-b652d880511b")
-		(property "Reference" "C55"
+		(property "Reference" "C100"
 			(at 33.02 168.0209 0)
 			(effects
 				(font
@@ -8344,7 +8091,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P2.50mm"
 			(at 28.2448 173.99 0)
 			(effects
 				(font
@@ -8380,76 +8127,7 @@
 		(instances
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
-					(reference "C55")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 125.73 104.14 270)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "86b4842e-b6a8-4592-b891-6984a880dc19")
-		(property "Reference" "C58"
-			(at 125.73 96.52 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1u"
-			(at 125.73 99.06 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 121.92 103.1748 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 125.73 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 125.73 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "7caad7be-89b9-404a-9be1-118c6dbc55e9")
-		)
-		(pin "1"
-			(uuid "3253def2-ebf9-4444-a72f-8548bc2c3517")
-		)
-		(instances
-			(project "zero"
-				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
-					(reference "C58")
+					(reference "C100")
 					(unit 1)
 				)
 			)
@@ -8483,7 +8161,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp"
 			(at 241.3 92.71 0)
 			(effects
 				(font
@@ -8623,6 +8301,76 @@
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
 					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 104.14 162.56 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8f484bb8-965c-42c6-bf38-8b090b5d53c8")
+		(property "Reference" "CE6"
+			(at 107.95 161.2899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100n"
+			(at 107.95 163.8299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 103.1748 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 104.14 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 104.14 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "72acb1c5-ff60-42ce-9eba-33a27d9a0dc9")
+		)
+		(pin "2"
+			(uuid "e2acb634-2c29-4719-9ab1-1a51598b64c4")
+		)
+		(instances
+			(project "zero"
+				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
+					(reference "CE6")
 					(unit 1)
 				)
 			)
@@ -8778,7 +8526,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 33.782 88.9 90)
 			(effects
 				(font
@@ -8848,7 +8596,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 183.388 35.56 90)
 			(effects
 				(font
@@ -8919,7 +8667,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 232.918 48.26 90)
 			(effects
 				(font
@@ -8956,6 +8704,140 @@
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
 					(reference "R81")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 124.46 49.53 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9eb3a0a0-98cd-4d3e-8665-84c852e04a7e")
+		(property "Reference" "C56"
+			(at 125.349 41.91 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1u"
+			(at 125.349 44.45 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
+			(at 120.65 48.5648 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 124.46 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 124.46 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "774b235b-d414-4075-8504-f909710aa6fd")
+		)
+		(pin "2"
+			(uuid "6d4e7d34-e753-46b3-87b9-57f7ae4df2d8")
+		)
+		(instances
+			(project "zero"
+				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
+					(reference "C56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 156.21 157.48 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9edbd4d4-7d61-47cc-abff-14b962f1a2fc")
+		(property "Reference" "#PWR35"
+			(at 156.21 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 156.21 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 156.21 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 156.21 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ef9b101f-d029-4308-9513-b06173b636c0")
+		)
+		(instances
+			(project "zero"
+				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
+					(reference "#PWR35")
 					(unit 1)
 				)
 			)
@@ -9176,7 +9058,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 242.57 69.088 90)
 			(effects
 				(font
@@ -9312,7 +9194,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 265.938 97.79 90)
 			(effects
 				(font
@@ -9380,7 +9262,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 38.1 33.9852 0)
 			(effects
 				(font
@@ -9423,17 +9305,35 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 121.92 161.29 0)
+		(lib_id "Device:C")
+		(at 92.71 162.56 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b8b2a0a3-8e21-4793-942b-950e1e5d7cc3")
-		(property "Reference" "#PWR036"
-			(at 121.92 167.64 0)
+		(uuid "b6da178a-dc5b-4ebd-889e-52acfa5a715e")
+		(property "Reference" "CE1"
+			(at 96.52 161.2899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100n"
+			(at 96.52 163.8299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 91.7448 166.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9441,16 +9341,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 121.92 166.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 121.92 161.29 0)
+		(property "Datasheet" "~"
+			(at 92.71 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9458,17 +9350,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
-			(at 121.92 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 121.92 161.29 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 92.71 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9477,78 +9360,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "a84a92db-3526-4eac-9333-5940b91f89b2")
+			(uuid "6057ff1c-3575-4fa4-a3fc-0a6de4c1c30c")
+		)
+		(pin "2"
+			(uuid "d10be854-e272-44fe-8d04-ac0b491972ff")
 		)
 		(instances
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
-					(reference "#PWR036")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Pedal:+9V")
-		(at 109.22 151.13 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b95dc394-ecc3-4ced-88e3-917c0aa3621a")
-		(property "Reference" "#PWR038"
-			(at 109.22 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+9V"
-			(at 109.22 146.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 109.22 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 109.22 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+9V\""
-			(at 109.22 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "25fb1840-efff-437b-a079-170485371514")
-		)
-		(instances
-			(project "zero"
-				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
-					(reference "#PWR038")
+					(reference "CE1")
 					(unit 1)
 				)
 			)
@@ -9581,7 +9401,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 259.08 79.7052 0)
 			(effects
 				(font
@@ -9650,7 +9470,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 64.77 70.8152 0)
 			(effects
 				(font
@@ -9693,6 +9513,72 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x01_Socket")
+		(at 168.91 52.07 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "be174591-deec-4402-b27a-8533b47bc49f")
+		(property "Reference" "CL1"
+			(at 167.64 52.7051 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Filter"
+			(at 168.91 57.912 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x01_D1.25mm_OD2.3mm"
+			(at 168.91 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 168.91 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 168.91 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b821e0e5-84f4-4695-8d2e-3e22b7f28f7c")
+		)
+		(instances
+			(project "zero"
+				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
+					(reference "CL1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Transistor_FET:MMBFJ113")
 		(at 189.23 44.45 90)
 		(unit 1)
@@ -9717,7 +9603,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
 			(at 191.135 39.37 0)
 			(effects
 				(font
@@ -9836,7 +9722,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 257.81 65.532 90)
 			(effects
 				(font
@@ -9889,7 +9775,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c12fab61-ee6a-4a41-a5e0-5193a48f2bf1")
-		(property "Reference" "R100"
+		(property "Reference" "R110"
 			(at 194.31 143.51 90)
 			(effects
 				(font
@@ -9905,7 +9791,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 194.31 151.638 90)
 			(effects
 				(font
@@ -9941,7 +9827,7 @@
 		(instances
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
-					(reference "R100")
+					(reference "R110")
 					(unit 1)
 				)
 			)
@@ -9973,7 +9859,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
 			(at 141.605 93.98 0)
 			(effects
 				(font
@@ -10067,6 +9953,72 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x01_Socket")
+		(at 114.3 49.53 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c4a73b80-3ba8-4e7d-ba1e-f25707dff0e8")
+		(property "Reference" "JF1"
+			(at 113.6649 48.26 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Filter"
+			(at 108.458 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x01_D1.25mm_OD2.3mm"
+			(at 114.3 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 114.3 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 114.3 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e365f942-1ac1-4e97-8239-ba0fae00779a")
+		)
+		(instances
+			(project "zero"
+				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
+					(reference "JF1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 54.61 33.02 270)
 		(unit 1)
@@ -10092,7 +10044,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 54.61 31.242 90)
 			(effects
 				(font
@@ -10162,7 +10114,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 133.858 35.56 90)
 			(effects
 				(font
@@ -10231,7 +10183,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 199.39 115.2652 0)
 			(effects
 				(font
@@ -10301,7 +10253,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 56.388 83.82 90)
 			(effects
 				(font
@@ -10369,7 +10321,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 224.79 52.832 90)
 			(effects
 				(font
@@ -10440,7 +10392,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 232.918 73.66 90)
 			(effects
 				(font
@@ -10511,7 +10463,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 232.918 60.96 90)
 			(effects
 				(font
@@ -10563,7 +10515,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d54bc689-2438-4fe7-a840-92a1f80b7f02")
-		(property "Reference" "R72"
+		(property "Reference" "R101"
 			(at 44.45 156.2099 0)
 			(effects
 				(font
@@ -10581,7 +10533,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 43.688 157.48 90)
 			(effects
 				(font
@@ -10617,7 +10569,7 @@
 		(instances
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
-					(reference "R72")
+					(reference "R101")
 					(unit 1)
 				)
 			)
@@ -10649,7 +10601,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 71.12 71.628 90)
 			(effects
 				(font
@@ -10882,34 +10834,34 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 175.26 104.14 270)
-		(mirror x)
+		(lib_id "Connector:Conn_01x01_Socket")
+		(at 147.32 106.68 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e23e61cc-d30c-4129-a061-03ad0fdebf04")
-		(property "Reference" "C61"
-			(at 175.26 96.52 90)
+		(uuid "e65fc1bf-8f7d-4c90-a6b5-e4f7546505b8")
+		(property "Reference" "CH2"
+			(at 146.05 107.3151 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "1u"
-			(at 175.26 99.06 90)
+		(property "Value" "Filter"
+			(at 147.32 112.522 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 171.45 103.1748 0)
+		(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x01_D1.25mm_OD2.3mm"
+			(at 147.32 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10918,7 +10870,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 175.26 104.14 0)
+			(at 147.32 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10926,25 +10878,129 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 175.26 104.14 0)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 147.32 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
 			)
-		)
-		(pin "2"
-			(uuid "6db03681-7e59-462d-9b49-5aa761fe9955")
 		)
 		(pin "1"
-			(uuid "e8a8d165-0d11-4f6b-a303-9cefad5c540a")
+			(uuid "3d0ece1f-b1a4-409c-80c5-a83154da956f")
 		)
 		(instances
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
-					(reference "C61")
+					(reference "CH2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Simulation_SPICE:VSIN")
+		(at 134.62 167.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e692318f-3f01-4e0b-8187-b69ba4d942e6")
+		(property "Reference" "V1"
+			(at 138.43 164.9701 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VSIN"
+			(at 138.43 167.5101 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 134.62 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
+			(at 134.62 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Voltage source, sinusoidal"
+			(at 134.62 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 134.62 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Params" "dc=0 ampl=100m f=1k ac=1"
+			(at 138.43 170.0501 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Sim.Type" "SIN"
+			(at 134.62 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "V"
+			(at 134.62 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "43b713e1-4c46-4f05-a4c6-b62656114920")
+		)
+		(pin "2"
+			(uuid "892b0d1a-1a4b-45df-aaae-b11e4446828f")
+		)
+		(instances
+			(project ""
+				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
+					(reference "V1")
 					(unit 1)
 				)
 			)
@@ -10978,7 +11034,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp"
 			(at 189.23 53.34 0)
 			(effects
 				(font
@@ -11082,7 +11138,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 71.12 109.728 90)
 			(effects
 				(font
@@ -11219,7 +11275,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp"
 			(at 139.7 107.95 0)
 			(effects
 				(font
@@ -11325,7 +11381,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp"
 			(at 189.23 107.95 0)
 			(effects
 				(font
@@ -11414,7 +11470,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fa05ef0d-0795-4b6c-adf2-70aefdc9d47c")
-		(property "Reference" "R102"
+		(property "Reference" "R112"
 			(at 259.08 143.51 90)
 			(effects
 				(font
@@ -11430,7 +11486,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 259.08 151.638 90)
 			(effects
 				(font
@@ -11466,114 +11522,7 @@
 		(instances
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
-					(reference "R102")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Simulation_SPICE:VSIN")
-		(at 134.62 156.21 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fbaeeb3d-93c5-4ebb-bb87-010b944af8c9")
-		(property "Reference" "V3"
-			(at 138.43 153.5401 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "VSIN"
-			(at 138.43 156.0801 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 134.62 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
-			(at 134.62 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Voltage source, sinusoidal"
-			(at 134.62 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" "1=+ 2=-"
-			(at 134.62 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Params" "dc=0 ampl=100m f=1k ac=1"
-			(at 138.43 158.6201 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Sim.Type" "SIN"
-			(at 134.62 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" "V"
-			(at 134.62 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "18af258b-5ad0-4c3a-8492-e35e61bcdc10")
-		)
-		(pin "2"
-			(uuid "7e835b18-99bb-4505-99cd-90e10cd4ac68")
-		)
-		(instances
-			(project ""
-				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
-					(reference "V3")
+					(reference "R112")
 					(unit 1)
 				)
 			)
@@ -11589,7 +11538,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fe43588d-6ac1-4542-b946-08d67d90d675")
-		(property "Reference" "R101"
+		(property "Reference" "R111"
 			(at 227.33 143.51 90)
 			(effects
 				(font
@@ -11605,7 +11554,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 227.33 148.082 90)
 			(effects
 				(font
@@ -11641,7 +11590,7 @@
 		(instances
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e"
-					(reference "R101")
+					(reference "R111")
 					(unit 1)
 				)
 			)

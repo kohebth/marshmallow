@@ -62,8 +62,9 @@
     {
       "analysis": "TRAN",
       "commands": [
-        ".tran 10u 8 0",
-        ".kicad adjustpaths"
+        ".tran 10u 10m 0",
+        ".kicad adjustpaths",
+        ".save all"
       ],
       "dottedSecondary": true,
       "margins": {
@@ -76,8 +77,8 @@
       "showGrid": true,
       "traces": [
         {
-          "color": "rgb(228, 26, 28)",
-          "signal": "V(XLR+)",
+          "color": "rgb(77, 175, 74)",
+          "signal": "V(CAB)",
           "trace_type": 257
         }
       ]

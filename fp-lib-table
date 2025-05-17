@@ -2,5 +2,5 @@
   (version 7)
   (lib (name "enclosure_kicad_footprints-main")(type "KiCad")(uri "${KIPRJMOD}/lib/enclosure_kicad_footprints-main.pretty")(options "")(descr ""))
   (lib (name "Enclosures")(type "KiCad")(uri "${KIPRJMOD}/lib/enclosure_kicad_footprints-main/Enclosures.pretty")(options "")(descr ""))
-  (lib (name "Pedal")(type "KiCad")(uri "${KIPRJMOD}/Pedal.pretty")(options "")(descr ""))
+  (lib (name "Pedal")(type "KiCad")(uri "${KIPRJMOD}/lib/Pedal.pretty")(options "")(descr ""))
 )
