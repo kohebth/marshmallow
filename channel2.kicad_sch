@@ -1916,6 +1916,12 @@
 		(uuid "4cf16e45-9dd7-43cd-ab5d-efa743e8c70f")
 	)
 	(junction
+		(at 69.85 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4e42b3c0-cdbd-466e-b21a-9a96581b04a1")
+	)
+	(junction
 		(at 245.11 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1934,7 +1940,7 @@
 		(uuid "4f391391-a805-4101-9696-54297de7c5e3")
 	)
 	(junction
-		(at 41.91 138.43)
+		(at 35.56 138.43)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "57d1b021-915e-4287-9f8b-334623361cf1")
@@ -2048,16 +2054,10 @@
 		(uuid "95f4fb9a-6441-4756-933e-45b56c6090cd")
 	)
 	(junction
-		(at 57.15 138.43)
+		(at 50.8 138.43)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "975bcade-aa4a-44ea-b01f-d9ee2baa1836")
-	)
-	(junction
-		(at 69.85 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "986e6de4-6d85-49ee-9bb1-fbe0539dcd90")
 	)
 	(junction
 		(at 121.92 143.51)
@@ -2090,7 +2090,7 @@
 		(uuid "a677a5af-ee09-4845-a4cb-86af3a8196e8")
 	)
 	(junction
-		(at 41.91 129.54)
+		(at 35.56 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a7b3998b-508f-4a34-ba82-b94fbcf32b2b")
@@ -2132,7 +2132,7 @@
 		(uuid "c0bdf017-7218-4bdb-aa43-c851641cb07c")
 	)
 	(junction
-		(at 57.15 127)
+		(at 50.8 127)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c18f2f3c-fe96-44ce-b286-c7dbb62c4dde")
@@ -2369,7 +2369,17 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 129.54) (xy 41.91 129.54)
+			(xy 55.88 124.46) (xy 55.88 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a389eb4-aac7-4be2-8ec2-c9950a6e5d64")
+	)
+	(wire
+		(pts
+			(xy 33.02 129.54) (xy 35.56 129.54)
 		)
 		(stroke
 			(width 0)
@@ -2489,7 +2499,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 129.54) (xy 31.75 129.54)
+			(xy 22.86 129.54) (xy 25.4 129.54)
 		)
 		(stroke
 			(width 0)
@@ -2519,7 +2529,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 138.43) (xy 46.99 138.43)
+			(xy 35.56 138.43) (xy 40.64 138.43)
 		)
 		(stroke
 			(width 0)
@@ -2609,7 +2619,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 124.46) (xy 40.64 124.46)
+			(xy 35.56 124.46) (xy 34.29 124.46)
 		)
 		(stroke
 			(width 0)
@@ -2626,6 +2636,16 @@
 			(type default)
 		)
 		(uuid "230994a5-bbfd-47bb-8f85-a256814a5e8e")
+	)
+	(wire
+		(pts
+			(xy 53.34 124.46) (xy 53.34 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24f68c94-8856-4b20-953e-0785d754e53d")
 	)
 	(wire
 		(pts
@@ -2769,7 +2789,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 127) (xy 57.15 138.43)
+			(xy 50.8 127) (xy 50.8 138.43)
 		)
 		(stroke
 			(width 0)
@@ -3509,7 +3529,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 151.13) (xy 44.45 151.13)
+			(xy 35.56 151.13) (xy 38.1 151.13)
 		)
 		(stroke
 			(width 0)
@@ -3639,7 +3659,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 129.54) (xy 41.91 138.43)
+			(xy 35.56 129.54) (xy 35.56 138.43)
 		)
 		(stroke
 			(width 0)
@@ -3686,16 +3706,6 @@
 			(type default)
 		)
 		(uuid "8b2f7c48-87b2-4d03-aecd-a2af84040f89")
-	)
-	(wire
-		(pts
-			(xy 57.15 127) (xy 59.69 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8dac61cd-e144-4374-94e0-db6ba7144468")
 	)
 	(wire
 		(pts
@@ -3749,7 +3759,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 120.65) (xy 40.64 124.46)
+			(xy 34.29 120.65) (xy 34.29 124.46)
 		)
 		(stroke
 			(width 0)
@@ -3819,7 +3829,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 151.13) (xy 57.15 151.13)
+			(xy 45.72 151.13) (xy 50.8 151.13)
 		)
 		(stroke
 			(width 0)
@@ -3939,6 +3949,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 127) (xy 59.69 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a32425f0-84d2-476a-ac2c-d5957386ff0e")
+	)
+	(wire
+		(pts
 			(xy 179.07 102.87) (xy 179.07 106.68)
 		)
 		(stroke
@@ -3989,7 +4009,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 138.43) (xy 57.15 151.13)
+			(xy 50.8 138.43) (xy 50.8 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4609,7 +4629,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 138.43) (xy 41.91 151.13)
+			(xy 35.56 138.43) (xy 35.56 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4719,7 +4739,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 138.43) (xy 57.15 138.43)
+			(xy 48.26 138.43) (xy 50.8 138.43)
 		)
 		(stroke
 			(width 0)
@@ -4766,6 +4786,16 @@
 			(type default)
 		)
 		(uuid "f5c6b16a-099a-47ca-b625-e5cf8c799cdb")
+	)
+	(wire
+		(pts
+			(xy 53.34 127) (xy 50.8 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5ce9738-fbdc-4b8a-8e55-fc6f30c2c342")
 	)
 	(wire
 		(pts
@@ -5002,7 +5032,7 @@
 	)
 	(global_label "VREF"
 		(shape input)
-		(at 40.64 120.65 90)
+		(at 34.29 120.65 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5012,7 +5042,7 @@
 		)
 		(uuid "5172d094-26f1-47de-8acb-6121702a9388")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.64 113.0686 90)
+			(at 34.29 113.0686 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5090,7 +5120,7 @@
 	)
 	(global_label "GEQ"
 		(shape input)
-		(at 29.21 129.54 180)
+		(at 22.86 129.54 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5100,7 +5130,7 @@
 		)
 		(uuid "98035eaf-65ea-466a-9773-dd7318e8a8f2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 22.4753 129.54 0)
+			(at 16.1253 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5274,7 +5304,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0198d96f-40a9-44b7-9d40-f60115b4f94f")
-		(property "Reference" "U7"
+		(property "Reference" "U6"
 			(at 113.03 119.38 0)
 			(effects
 				(font
@@ -5290,7 +5320,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SIP:SIP-8_19x3mm_P2.54mm"
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket_LongPads"
 			(at 113.03 129.54 0)
 			(effects
 				(font
@@ -5380,7 +5410,7 @@
 		(instances
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e/c7d13b8c-0284-41f2-a6db-58e8566a75c1"
-					(reference "U7")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -5449,72 +5479,6 @@
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e/c7d13b8c-0284-41f2-a6db-58e8566a75c1"
 					(reference "R17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x01_Socket")
-		(at 96.52 116.84 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0b72242a-a974-42fd-bca9-26fc0200a1f1")
-		(property "Reference" "JB3"
-			(at 97.79 116.2049 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "~"
-			(at 96.52 110.998 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x01_D1.25mm_OD2.3mm"
-			(at 96.52 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 96.52 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 96.52 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "23132bd4-a1b8-4eb7-a7d8-66e34469b356")
-		)
-		(instances
-			(project "zero"
-				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e/c7d13b8c-0284-41f2-a6db-58e8566a75c1"
-					(reference "JB3")
 					(unit 1)
 				)
 			)
@@ -6416,72 +6380,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x01_Socket")
-		(at 102.87 116.84 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "2065bc91-648e-4217-965e-eeac5216c6b0")
-		(property "Reference" "JA3"
-			(at 104.14 116.2049 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "~"
-			(at 102.87 110.998 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x01_D1.25mm_OD2.3mm"
-			(at 102.87 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 102.87 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 102.87 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "a99f24a1-c8e3-459f-a8e8-099ccc532252")
-		)
-		(instances
-			(project "zero"
-				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e/c7d13b8c-0284-41f2-a6db-58e8566a75c1"
-					(reference "JA3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 68.58 69.85 0)
 		(mirror y)
@@ -6988,72 +6886,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x01_Socket")
-		(at 25.4 151.13 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "28c7690e-93fe-4bcb-9745-31732511f09c")
-		(property "Reference" "JA5"
-			(at 26.67 150.4949 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "~"
-			(at 25.4 145.288 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x01_D1.25mm_OD2.3mm"
-			(at 25.4 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 25.4 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 25.4 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "7c00c1ee-c242-4aa3-88e3-8244bc4a6c39")
-		)
-		(instances
-			(project "zero"
-				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e/c7d13b8c-0284-41f2-a6db-58e8566a75c1"
-					(reference "JA5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 261.62 57.15 0)
 		(unit 1)
@@ -7271,7 +7103,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "38c1e9b9-fe1b-4c3f-a6dc-d4d03402e0bb")
-		(property "Reference" "U8"
+		(property "Reference" "U5"
 			(at 237.49 124.46 0)
 			(effects
 				(font
@@ -7287,7 +7119,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SIP:SIP-8_19x3mm_P2.54mm"
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket_LongPads"
 			(at 237.49 134.62 0)
 			(effects
 				(font
@@ -7377,7 +7209,7 @@
 		(instances
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e/c7d13b8c-0284-41f2-a6db-58e8566a75c1"
-					(reference "U8")
+					(reference "U5")
 					(unit 2)
 				)
 			)
@@ -7652,72 +7484,6 @@
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e/c7d13b8c-0284-41f2-a6db-58e8566a75c1"
 					(reference "RJ3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x01_Socket")
-		(at 99.06 163.83 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "40be718b-83e3-46da-a6f6-14c7db988fad")
-		(property "Reference" "JB4"
-			(at 97.79 164.4651 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "~"
-			(at 99.06 169.672 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x01_D1.25mm_OD2.3mm"
-			(at 99.06 163.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 99.06 163.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 99.06 163.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "52cd6b98-8a97-48db-a6d9-d94dac154ab1")
-		)
-		(instances
-			(project "zero"
-				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e/c7d13b8c-0284-41f2-a6db-58e8566a75c1"
-					(reference "JB4")
 					(unit 1)
 				)
 			)
@@ -8215,7 +7981,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4b216642-d5f5-4afa-951d-45e8ed43956c")
-		(property "Reference" "U8"
+		(property "Reference" "U5"
 			(at 163.83 97.7899 0)
 			(effects
 				(font
@@ -8233,7 +7999,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SIP:SIP-8_19x3mm_P2.54mm"
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket_LongPads"
 			(at 165.1 99.06 0)
 			(effects
 				(font
@@ -8323,7 +8089,7 @@
 		(instances
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e/c7d13b8c-0284-41f2-a6db-58e8566a75c1"
-					(reference "U8")
+					(reference "U5")
 					(unit 3)
 				)
 			)
@@ -9382,25 +9148,25 @@
 			)
 		)
 		(pin "2"
-			(uuid "992120c0-e397-4dca-ae1f-4e3166fd4f66")
+			(uuid "992120c0-e397-4dca-ae1f-4e3166fd4f67")
 		)
 		(pin "1"
-			(uuid "638fa516-b1ed-451a-ae04-2b169ad208d3")
+			(uuid "638fa516-b1ed-451a-ae04-2b169ad208d4")
 		)
 		(pin "4"
 			(uuid "82b77193-2289-4b5a-bbbc-858a01860c30")
 		)
 		(pin "7"
-			(uuid "b259175a-6829-4308-baf9-e2e9803dbccb")
+			(uuid "b259175a-6829-4308-baf9-e2e9803dbccc")
 		)
 		(pin "6"
-			(uuid "5e3f468e-f837-498b-8c38-0b6843d6eff1")
+			(uuid "5e3f468e-f837-498b-8c38-0b6843d6eff2")
 		)
 		(pin "5"
-			(uuid "daad266a-a73d-4d9f-8e0f-22d3fc1865e2")
+			(uuid "daad266a-a73d-4d9f-8e0f-22d3fc1865e3")
 		)
 		(pin "3"
-			(uuid "4547f10f-67e3-482f-bd29-a78ecfc1b8ee")
+			(uuid "4547f10f-67e3-482f-bd29-a78ecfc1b8ef")
 		)
 		(pin "8"
 			(uuid "2a185b36-bea7-430e-973f-6b2a4ebcbfb3")
@@ -9905,23 +9671,22 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "713edabe-6a9a-4b43-b1eb-a5e3bd79e710")
 		(property "Reference" "JA1"
-			(at 123.8251 82.55 90)
+			(at 122.555 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "~"
-			(at 129.032 81.28 0)
+			(at 122.555 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x01_D1.25mm_OD2.3mm"
@@ -10043,7 +9808,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "73d64a58-bf6c-4f10-8ac7-f7e3eda37bb9")
-		(property "Reference" "U8"
+		(property "Reference" "U5"
 			(at 153.67 134.62 0)
 			(effects
 				(font
@@ -10059,7 +9824,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SIP:SIP-8_19x3mm_P2.54mm"
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket_LongPads"
 			(at 153.67 144.78 0)
 			(effects
 				(font
@@ -10129,27 +9894,27 @@
 			(uuid "dc32ead2-a22e-41c0-8144-dd2186c6007f")
 		)
 		(pin "4"
-			(uuid "0c74e988-e29e-4d2f-b005-dfde80739fa5")
+			(uuid "0c74e988-e29e-4d2f-b005-dfde80739fa6")
 		)
 		(pin "7"
-			(uuid "b259175a-6829-4308-baf9-e2e9803dbccd")
+			(uuid "b259175a-6829-4308-baf9-e2e9803dbcce")
 		)
 		(pin "6"
-			(uuid "5e3f468e-f837-498b-8c38-0b6843d6eff3")
+			(uuid "5e3f468e-f837-498b-8c38-0b6843d6eff4")
 		)
 		(pin "5"
-			(uuid "daad266a-a73d-4d9f-8e0f-22d3fc1865e4")
+			(uuid "daad266a-a73d-4d9f-8e0f-22d3fc1865e5")
 		)
 		(pin "3"
 			(uuid "5339bfc0-52ac-4b58-9bd3-e21b298cb02d")
 		)
 		(pin "8"
-			(uuid "a9cd3224-dc0f-43a7-a40d-d47f2dfd40ec")
+			(uuid "a9cd3224-dc0f-43a7-a40d-d47f2dfd40ed")
 		)
 		(instances
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e/c7d13b8c-0284-41f2-a6db-58e8566a75c1"
-					(reference "U8")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -10640,7 +10405,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL072")
-		(at 49.53 127 0)
+		(at 43.18 127 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10649,7 +10414,7 @@
 		(fields_autoplaced yes)
 		(uuid "8b014ed9-63df-4130-bd7a-924494dcff8b")
 		(property "Reference" "U4"
-			(at 49.53 116.84 0)
+			(at 43.18 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10657,7 +10422,7 @@
 			)
 		)
 		(property "Value" "TL072"
-			(at 49.53 119.38 0)
+			(at 43.18 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10665,7 +10430,7 @@
 			)
 		)
 		(property "Footprint" "Package_SIP:SIP-8_19x3mm_P2.54mm"
-			(at 49.53 127 0)
+			(at 43.18 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10674,7 +10439,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
-			(at 49.53 127 0)
+			(at 43.18 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10683,7 +10448,7 @@
 			)
 		)
 		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
-			(at 49.53 127 0)
+			(at 43.18 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10692,7 +10457,7 @@
 			)
 		)
 		(property "Sim.Library" "lib/TL07x.cir"
-			(at 49.53 127 0)
+			(at 43.18 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10701,7 +10466,7 @@
 			)
 		)
 		(property "Sim.Name" "TL072"
-			(at 49.53 127 0)
+			(at 43.18 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10710,7 +10475,7 @@
 			)
 		)
 		(property "Sim.Device" "SUBCKT"
-			(at 49.53 127 0)
+			(at 43.18 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10719,7 +10484,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8"
-			(at 49.53 127 0)
+			(at 43.18 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10734,22 +10499,22 @@
 			(uuid "6086715b-d2b4-4d9a-87a9-7f892308f4cf")
 		)
 		(pin "4"
-			(uuid "0c74e988-e29e-4d2f-b005-dfde80739fa5")
+			(uuid "0c74e988-e29e-4d2f-b005-dfde80739fa7")
 		)
 		(pin "7"
-			(uuid "b259175a-6829-4308-baf9-e2e9803dbccd")
+			(uuid "b259175a-6829-4308-baf9-e2e9803dbccf")
 		)
 		(pin "6"
-			(uuid "5e3f468e-f837-498b-8c38-0b6843d6eff3")
+			(uuid "5e3f468e-f837-498b-8c38-0b6843d6eff5")
 		)
 		(pin "5"
-			(uuid "daad266a-a73d-4d9f-8e0f-22d3fc1865e4")
+			(uuid "daad266a-a73d-4d9f-8e0f-22d3fc1865e6")
 		)
 		(pin "3"
 			(uuid "9c95149d-77bd-4e49-9c20-c5c3870105a8")
 		)
 		(pin "8"
-			(uuid "a9cd3224-dc0f-43a7-a40d-d47f2dfd40ec")
+			(uuid "a9cd3224-dc0f-43a7-a40d-d47f2dfd40ee")
 		)
 		(instances
 			(project "zero"
@@ -10852,25 +10617,25 @@
 			)
 		)
 		(pin "2"
-			(uuid "992120c0-e397-4dca-ae1f-4e3166fd4f67")
+			(uuid "992120c0-e397-4dca-ae1f-4e3166fd4f68")
 		)
 		(pin "1"
-			(uuid "638fa516-b1ed-451a-ae04-2b169ad208d4")
+			(uuid "638fa516-b1ed-451a-ae04-2b169ad208d5")
 		)
 		(pin "4"
 			(uuid "9ac355c1-8210-4739-8987-e3cb9fd9cada")
 		)
 		(pin "7"
-			(uuid "b259175a-6829-4308-baf9-e2e9803dbcce")
+			(uuid "b259175a-6829-4308-baf9-e2e9803dbcd0")
 		)
 		(pin "6"
-			(uuid "5e3f468e-f837-498b-8c38-0b6843d6eff4")
+			(uuid "5e3f468e-f837-498b-8c38-0b6843d6eff6")
 		)
 		(pin "5"
-			(uuid "daad266a-a73d-4d9f-8e0f-22d3fc1865e5")
+			(uuid "daad266a-a73d-4d9f-8e0f-22d3fc1865e7")
 		)
 		(pin "3"
-			(uuid "4547f10f-67e3-482f-bd29-a78ecfc1b8ef")
+			(uuid "4547f10f-67e3-482f-bd29-a78ecfc1b8f0")
 		)
 		(pin "8"
 			(uuid "1776243e-ed7f-4e95-afd5-1c551ea3b5b7")
@@ -10956,7 +10721,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 50.8 138.43 90)
+		(at 44.45 138.43 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10965,7 +10730,7 @@
 		(fields_autoplaced yes)
 		(uuid "8e31de3f-a727-4796-8fe9-1f8e68609261")
 		(property "Reference" "R33"
-			(at 50.8 132.08 90)
+			(at 44.45 132.08 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10973,7 +10738,7 @@
 			)
 		)
 		(property "Value" "22k"
-			(at 50.8 134.62 90)
+			(at 44.45 134.62 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10981,7 +10746,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 50.8 140.208 90)
+			(at 44.45 140.208 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10990,7 +10755,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 50.8 138.43 0)
+			(at 44.45 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10999,7 +10764,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 50.8 138.43 0)
+			(at 44.45 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11477,6 +11242,71 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x01_Socket")
+		(at 53.34 119.38 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a0f0b673-884f-48e6-a1d5-e20e31757a35")
+		(property "Reference" "JA3"
+			(at 53.34 115.57 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 53.34 118.11 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x01_D1.25mm_OD2.3mm"
+			(at 53.34 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 53.34 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 53.34 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f2bd9359-7516-46c1-84f5-3112ac965696")
+		)
+		(instances
+			(project "zero"
+				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e/c7d13b8c-0284-41f2-a6db-58e8566a75c1"
+					(reference "JA3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Amplifier_Operational:TL072")
 		(at 60.96 180.34 0)
 		(unit 2)
@@ -11486,7 +11316,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a19496ef-303a-4720-8e85-74aef1d3bd23")
-		(property "Reference" "U7"
+		(property "Reference" "U6"
 			(at 60.96 170.18 0)
 			(effects
 				(font
@@ -11502,7 +11332,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SIP:SIP-8_19x3mm_P2.54mm"
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket_LongPads"
 			(at 60.96 180.34 0)
 			(effects
 				(font
@@ -11566,25 +11396,25 @@
 			)
 		)
 		(pin "3"
-			(uuid "d4b1068a-af26-4cc6-a20b-c6c90878a139")
+			(uuid "d4b1068a-af26-4cc6-a20b-c6c90878a13a")
 		)
 		(pin "2"
-			(uuid "4236382a-8f5a-44af-9527-b9276746b661")
+			(uuid "4236382a-8f5a-44af-9527-b9276746b662")
 		)
 		(pin "7"
 			(uuid "789eaff2-180d-4159-8a32-252d832a687f")
 		)
 		(pin "1"
-			(uuid "dba6e065-d130-4afb-83dd-bd9bdc5fc76a")
+			(uuid "dba6e065-d130-4afb-83dd-bd9bdc5fc76b")
 		)
 		(pin "5"
 			(uuid "59cee1ff-30d1-457b-bde6-7e97914339fd")
 		)
 		(pin "8"
-			(uuid "379fd908-a4c9-485b-be5e-51dab2f8c22c")
+			(uuid "379fd908-a4c9-485b-be5e-51dab2f8c22d")
 		)
 		(pin "4"
-			(uuid "a9139ddb-0dfa-4823-aad5-28708104c843")
+			(uuid "a9139ddb-0dfa-4823-aad5-28708104c844")
 		)
 		(pin "6"
 			(uuid "c8663abe-0776-454f-9264-024003be87b6")
@@ -11592,7 +11422,7 @@
 		(instances
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e/c7d13b8c-0284-41f2-a6db-58e8566a75c1"
-					(reference "U7")
+					(reference "U6")
 					(unit 2)
 				)
 			)
@@ -11872,72 +11702,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x01_Socket")
-		(at 104.14 163.83 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a6e607a7-3f75-4699-84f4-bd851bda58e0")
-		(property "Reference" "JA4"
-			(at 102.87 164.4651 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "~"
-			(at 104.14 169.672 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x01_D1.25mm_OD2.3mm"
-			(at 104.14 163.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 104.14 163.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 104.14 163.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "fd22fc40-2505-42c7-bbe5-9f5d230dcbf3")
-		)
-		(instances
-			(project "zero"
-				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e/c7d13b8c-0284-41f2-a6db-58e8566a75c1"
-					(reference "JA4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 68.58 101.6 0)
 		(unit 1)
@@ -12011,23 +11775,22 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "ae57651e-64af-445a-886b-eb5823ada426")
 		(property "Reference" "JA2"
-			(at 130.1749 80.01 90)
+			(at 131.445 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "~"
-			(at 124.968 81.28 0)
+			(at 131.445 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x01_D1.25mm_OD2.3mm"
@@ -12228,25 +11991,25 @@
 			)
 		)
 		(pin "3"
-			(uuid "d4b1068a-af26-4cc6-a20b-c6c90878a139")
+			(uuid "d4b1068a-af26-4cc6-a20b-c6c90878a13b")
 		)
 		(pin "2"
-			(uuid "4236382a-8f5a-44af-9527-b9276746b661")
+			(uuid "4236382a-8f5a-44af-9527-b9276746b663")
 		)
 		(pin "7"
 			(uuid "366296b4-57d5-4477-9f15-82f2cecc2c29")
 		)
 		(pin "1"
-			(uuid "dba6e065-d130-4afb-83dd-bd9bdc5fc76a")
+			(uuid "dba6e065-d130-4afb-83dd-bd9bdc5fc76c")
 		)
 		(pin "5"
 			(uuid "59933d73-f245-44d4-8544-046e01760735")
 		)
 		(pin "8"
-			(uuid "379fd908-a4c9-485b-be5e-51dab2f8c22c")
+			(uuid "379fd908-a4c9-485b-be5e-51dab2f8c22e")
 		)
 		(pin "4"
-			(uuid "a9139ddb-0dfa-4823-aad5-28708104c843")
+			(uuid "a9139ddb-0dfa-4823-aad5-28708104c845")
 		)
 		(pin "6"
 			(uuid "562395e5-14a1-452c-9729-b9705083fa06")
@@ -12732,7 +12495,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 35.56 129.54 90)
+		(at 29.21 129.54 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12741,7 +12504,7 @@
 		(fields_autoplaced yes)
 		(uuid "c63a83d5-313e-4d40-a66a-0f345b4a9768")
 		(property "Reference" "R32"
-			(at 35.56 123.19 90)
+			(at 29.21 123.19 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12749,7 +12512,7 @@
 			)
 		)
 		(property "Value" "22k"
-			(at 35.56 125.73 90)
+			(at 29.21 125.73 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12757,7 +12520,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 35.56 131.318 90)
+			(at 29.21 131.318 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12766,7 +12529,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 35.56 129.54 0)
+			(at 29.21 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12775,7 +12538,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 35.56 129.54 0)
+			(at 29.21 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12979,6 +12742,73 @@
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e/c7d13b8c-0284-41f2-a6db-58e8566a75c1"
 					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Socket")
+		(at 55.88 119.38 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ce5129ad-1234-43f3-a6b2-75aa5e1ba4df")
+		(property "Reference" "JB3"
+			(at 57.15 119.3799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 57.15 121.285 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x01_D1.25mm_OD2.3mm"
+			(at 55.88 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 55.88 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 55.88 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2d3bd27c-fcd4-4eec-9f44-bcc10afb6d4f")
+		)
+		(instances
+			(project "zero"
+				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e/c7d13b8c-0284-41f2-a6db-58e8566a75c1"
+					(reference "JB3")
 					(unit 1)
 				)
 			)
@@ -13684,7 +13514,7 @@
 			(uuid "f1adffd4-7945-429f-8c3a-699f8fe4313c")
 		)
 		(pin "4"
-			(uuid "0c74e988-e29e-4d2f-b005-dfde80739fa7")
+			(uuid "0c74e988-e29e-4d2f-b005-dfde80739fa8")
 		)
 		(pin "7"
 			(uuid "b259175a-6829-4308-baf9-e2e9803dbcd2")
@@ -13699,78 +13529,12 @@
 			(uuid "2dfc8f0c-410e-4682-8e68-662a06f39d53")
 		)
 		(pin "8"
-			(uuid "a9cd3224-dc0f-43a7-a40d-d47f2dfd40ee")
+			(uuid "a9cd3224-dc0f-43a7-a40d-d47f2dfd40ef")
 		)
 		(instances
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e/c7d13b8c-0284-41f2-a6db-58e8566a75c1"
 					(reference "U3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x01_Socket")
-		(at 31.75 140.97 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "daad3acb-80d3-4c8f-a7f1-6ed7d5468b05")
-		(property "Reference" "JB5"
-			(at 33.02 140.3349 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "~"
-			(at 31.75 135.128 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x01_D1.25mm_OD2.3mm"
-			(at 31.75 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 31.75 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 31.75 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "baf32fcb-4100-45af-84f3-dfdbdd647d9d")
-		)
-		(instances
-			(project "zero"
-				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e/c7d13b8c-0284-41f2-a6db-58e8566a75c1"
-					(reference "JB5")
 					(unit 1)
 				)
 			)
@@ -14061,7 +13825,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ee499f33-abc5-4b5e-976d-80ac4b5de08e")
-		(property "Reference" "U7"
+		(property "Reference" "U6"
 			(at 156.21 97.7899 0)
 			(effects
 				(font
@@ -14079,7 +13843,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SIP:SIP-8_19x3mm_P2.54mm"
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket_LongPads"
 			(at 157.48 99.06 0)
 			(effects
 				(font
@@ -14143,25 +13907,25 @@
 			)
 		)
 		(pin "2"
-			(uuid "992120c0-e397-4dca-ae1f-4e3166fd4f66")
+			(uuid "992120c0-e397-4dca-ae1f-4e3166fd4f69")
 		)
 		(pin "1"
-			(uuid "638fa516-b1ed-451a-ae04-2b169ad208d3")
+			(uuid "638fa516-b1ed-451a-ae04-2b169ad208d6")
 		)
 		(pin "4"
 			(uuid "6e1c516c-fcfe-4a5a-9976-706376a99045")
 		)
 		(pin "7"
-			(uuid "b259175a-6829-4308-baf9-e2e9803dbccb")
+			(uuid "b259175a-6829-4308-baf9-e2e9803dbcd1")
 		)
 		(pin "6"
-			(uuid "5e3f468e-f837-498b-8c38-0b6843d6eff1")
+			(uuid "5e3f468e-f837-498b-8c38-0b6843d6eff7")
 		)
 		(pin "5"
-			(uuid "daad266a-a73d-4d9f-8e0f-22d3fc1865e2")
+			(uuid "daad266a-a73d-4d9f-8e0f-22d3fc1865e8")
 		)
 		(pin "3"
-			(uuid "4547f10f-67e3-482f-bd29-a78ecfc1b8ee")
+			(uuid "4547f10f-67e3-482f-bd29-a78ecfc1b8f1")
 		)
 		(pin "8"
 			(uuid "ad8407e0-34f8-4828-a8fa-eae11361a909")
@@ -14169,7 +13933,7 @@
 		(instances
 			(project "zero"
 				(path "/b13987f8-df93-46fe-b8df-5f5a4126200e/c7d13b8c-0284-41f2-a6db-58e8566a75c1"
-					(reference "U7")
+					(reference "U6")
 					(unit 3)
 				)
 			)
@@ -14177,7 +13941,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 48.26 151.13 270)
+		(at 41.91 151.13 270)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -14187,7 +13951,7 @@
 		(fields_autoplaced yes)
 		(uuid "f2a2d5e0-9e5e-4cfc-a804-323c79babcf4")
 		(property "Reference" "C27"
-			(at 48.26 143.51 90)
+			(at 41.91 143.51 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14195,7 +13959,7 @@
 			)
 		)
 		(property "Value" "10p"
-			(at 48.26 146.05 90)
+			(at 41.91 146.05 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14203,7 +13967,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 44.45 150.1648 0)
+			(at 38.1 150.1648 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14212,7 +13976,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 48.26 151.13 0)
+			(at 41.91 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14221,7 +13985,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 48.26 151.13 0)
+			(at 41.91 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)

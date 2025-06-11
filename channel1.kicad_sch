@@ -1688,12 +1688,6 @@
 		(uuid "7fbf1239-c009-47b4-9c31-9223e7c7082b")
 	)
 	(junction
-		(at 135.89 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8d61d1f6-1957-450b-9462-a8656c3e66e0")
-	)
-	(junction
 		(at 116.84 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1710,6 +1704,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a5e5d5f2-fac3-4381-813d-a4d3775ae93f")
+	)
+	(junction
+		(at 123.19 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b8f6ec22-3c92-46b1-8821-2329e868ab42")
 	)
 	(junction
 		(at 135.89 78.74)
@@ -1793,7 +1793,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 125.73) (xy 129.54 125.73)
+			(xy 123.19 125.73) (xy 129.54 125.73)
 		)
 		(stroke
 			(width 0)
@@ -1913,7 +1913,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 121.92) (xy 116.84 121.92)
+			(xy 125.73 121.92) (xy 123.19 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2303,16 +2303,6 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 121.92) (xy 135.89 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b822a164-6ec9-4806-abaf-bd01ca14a90e")
-	)
-	(wire
-		(pts
 			(xy 135.89 109.22) (xy 133.35 109.22)
 		)
 		(stroke
@@ -2413,7 +2403,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 121.92) (xy 135.89 125.73)
+			(xy 123.19 121.92) (xy 123.19 125.73)
 		)
 		(stroke
 			(width 0)
@@ -2573,6 +2563,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 121.92) (xy 135.89 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8292dcc-b9f1-43db-ac62-63aa917de38d")
+	)
+	(wire
+		(pts
 			(xy 214.63 115.57) (xy 219.71 115.57)
 		)
 		(stroke
@@ -2590,6 +2590,16 @@
 			(type default)
 		)
 		(uuid "fb0b3a35-419f-4906-8d40-b9908fc66b2d")
+	)
+	(wire
+		(pts
+			(xy 123.19 121.92) (xy 116.84 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb322f92-4e8d-4810-9e9c-597bb8ccebff")
 	)
 	(wire
 		(pts
@@ -3261,14 +3271,12 @@
 	)
 	(symbol
 		(lib_id "Pedal:R_Pot")
-		(at 129.54 121.92 90)
-		(mirror x)
+		(at 129.54 121.92 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2ae83acc-5548-4b61-9bbb-f55bb697752d")
 		(property "Reference" "RV1"
 			(at 129.54 115.57 90)
@@ -3332,7 +3340,7 @@
 			)
 		)
 		(property "Sim.Params" "r=500k pos={CLNGAIN}"
-			(at 284.48 -7.62 0)
+			(at -25.4 -7.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
